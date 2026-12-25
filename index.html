@@ -2371,9 +2371,9 @@ refraction:el=>makeSim(el,'প্রতিসরণ: স্নেলের স�
 lens:el=>makeSim(el,'উত্তল লেন্সে প্রতিবিম্ব',[{label:'বস্তুর দূরত্ব u',min:6,max:60,val:30,unit:'cm'},{label:'ফোকাস দূরত্ব f',min:5,max:25,val:15,unit:'cm'}],([u,f],svg)=>{
  const sc=5.2,P=400,axis=140,ox=P-u*sc,h=72;
  let s='<line x1="35" y1="'+axis+'" x2="695" y2="'+axis+'" stroke="#33448a" stroke-dasharray="6 6"/>'
- +'<path d="M'+P+' 35 Q '+(P+34)+' '+axis+' '+P+' 245 Q '+(P-34)+' '+axis+' '+P+' 35" fill="rgba(34,211,238,.25)" stroke="#22d3ee" stroke-width="3"/>'
- +[[P-f*sc,'F'],[P+f*sc,'F'],[P-2*f*sc,'2F'],[P+2*f*sc,'2F']].forEach(([x,l])=>{s+='<circle cx="'+x+'" cy="'+axis+'" r="4" fill="#fbbf24"/><text x="'+(x-8)+'" y="'+(axis+26)+'" fill="#fcd34d" font-size="14">'+l+'</text>';})
- +'<line x1="'+ox+'" y1="'+axis+'" x2="'+ox+'" y2="'+(axis-h)+'" stroke="#22d3ee" stroke-width="6"/><text x="'+(ox-22)+'" y="'+(axis+48)+'" fill="#67e8f9" font-size="15">বস্তু</text>';
+ +'<path d="M'+P+' 35 Q '+(P+34)+' '+axis+' '+P+' 245 Q '+(P-34)+' '+axis+' '+P+' 35" fill="rgba(34,211,238,.25)" stroke="#22d3ee" stroke-width="3"/>';
+ [[P-f*sc,'F'],[P+f*sc,'F'],[P-2*f*sc,'2F'],[P+2*f*sc,'2F']].forEach(([x,l])=>{s+='<circle cx="'+x+'" cy="'+axis+'" r="4" fill="#fbbf24"/><text x="'+(x-8)+'" y="'+(axis+26)+'" fill="#fcd34d" font-size="14">'+l+'</text>';});
+ s+='<line x1="'+ox+'" y1="'+axis+'" x2="'+ox+'" y2="'+(axis-h)+'" stroke="#22d3ee" stroke-width="6"/><text x="'+(ox-22)+'" y="'+(axis+48)+'" fill="#67e8f9" font-size="15">বস্তু</text>';
  let out;
  if(u===f){out='বস্তু ঠিক ফোকাসে — প্রতিবিম্ব অসীমে, তৈরি হয় না।';}
  else{const v=f*u/(u-f),m=Math.abs(v)/u,real=v>0;
@@ -2445,7 +2445,7 @@ halflife:el=>makeSim(el,'অর্ধায়ু (Half-life)',[{label:'অর�
  return t+' দিনে = '+fmt(t/half)+' টি অর্ধায়ু → অবশিষ্ট <b>'+fmt(remain,1)+'%</b>। প্রতি অর্ধায়ুতে ঠিক অর্ধেক ভেঙে যায় — কখনো পুরোপুরি শূন্য হয় না!';
 })
 };
-document.querySelectorAll('.sim[data-sim]').forEach(el=>{const fn=SIMS[el.dataset.sim];if(fn)fn(el);});
+document.querySelectorAll('.sim[data-sim]').forEach(el=>{const fn=SIMS[el.dataset.sim];if(fn){try{fn(el);}catch(e){console.error(el.dataset.sim,e);}}});
 })();
 
 
