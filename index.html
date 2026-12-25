@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>পদার্থবিজ্ঞান পোর্টাল | Class 9-10 Physics — আলোর প্রতিফলন</title>
+<meta name="description" content="Class 9-10 Physics interactive portal: Chapter 8 Reflection of Light, every topic explained simply in Bengali with interactive ray diagrams, mirror simulations, formula calculators and quizzes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070b1a;--bg2:#0b1230;--card:#101a3d;--card2:#14204d;--line:#26356e;--txt:#eef2ff;--mut:#aab6e8;--cy:#22d3ee;--am:#fbbf24;--pk:#f472b6;--gr:#34d399;--rd:#fb7185;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Hind Siliguri',system-ui,sans-serif;background:radial-gradient(1100px 600px at 85% -5%,#1d2a6b 0,transparent 60%),radial-gradient(900px 500px at -10% 30%,#123a5c 0,transparent 55%),var(--bg);color:var(--txt);line-height:1.75;font-size:17px}
+a{color:var(--cy);text-decoration:none}
+.en{font-family:'Space Grotesk',sans-serif;letter-spacing:.02em}
+header{position:sticky;top:0;z-index:50;background:rgba(7,11,26,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hbar{max-width:1240px;margin:auto;display:flex;gap:14px;align-items:center;padding:10px 18px}
+.logo{font-size:26px}
+.htitle{font-weight:700;font-size:18px;line-height:1.25}
+.htitle small{display:block;color:var(--mut);font-weight:500;font-size:12.5px}
+.hbar .sp{flex:1}
+.pill{border:1px solid var(--line);background:var(--card);color:var(--txt);border-radius:999px;padding:6px 14px;font-family:inherit;font-size:14px;cursor:pointer}
+.pill:hover{border-color:var(--cy)}
+#progWrap{height:4px;background:#16204a}
+#prog{height:100%;width:0;background:linear-gradient(90deg,var(--cy),var(--am));transition:width .2s}
+.layout{max-width:1240px;margin:auto;display:grid;grid-template-columns:250px 1fr;gap:26px;padding:22px 18px 70px}
+nav.side{position:sticky;top:86px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;padding-right:4px}
+nav.side h3{font-size:13px;color:var(--am);letter-spacing:.08em;margin:16px 0 6px;text-transform:uppercase}
+nav.side a{display:block;color:var(--mut);padding:6px 10px;border-radius:10px;font-size:15px;line-height:1.45}
+nav.side a:hover,nav.side a.on{background:var(--card2);color:#fff}
+nav.side a.done::after{content:' ✓';color:var(--gr);font-weight:700}
+#search{width:100%;background:var(--card);border:1px solid var(--line);color:#fff;border-radius:12px;padding:10px 12px;font-family:inherit;font-size:15px}
+.hero{background:linear-gradient(135deg,#13215c,#0a2e4a 60%,#3b1450);border:1px solid var(--line);border-radius:24px;padding:34px 30px;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(28px,4.6vw,46px);line-height:1.25}
+.hero p{color:#d6defc;max-width:720px;margin-top:10px;font-size:18px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.badge{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);padding:4px 13px;border-radius:999px;font-size:14px}
+.heroSvg{position:absolute;right:-10px;bottom:-6px;width:min(360px,55%);opacity:.95;pointer-events:none}
+.note{margin-top:16px;background:#2a1e05;border:1px solid #8a6a14;color:#ffe9b0;border-radius:14px;padding:12px 16px;font-size:15px}
+section.topic{background:linear-gradient(180deg,var(--card),#0d1638);border:1px solid var(--line);border-radius:var(--r);padding:28px;margin-top:26px;scroll-margin-top:92px}
+section.topic h2{font-size:clamp(23px,3vw,31px);line-height:1.35}
+section.topic h2 .no{color:var(--am);font-family:'Space Grotesk'}
+section.topic h2 .sub{display:block;font-size:15px;color:var(--mut);font-weight:500}
+section.topic h3{margin:20px 0 6px;color:var(--cy);font-size:19px}
+section.topic p{margin:8px 0;color:#dde5ff}
+section.topic ul{margin:8px 0 8px 22px;color:#dde5ff}
+section.topic li{margin:4px 0}
+b.k{color:#fff;background:rgba(34,211,238,.16);padding:0 6px;border-radius:6px}
+.formula{background:#081026;border:1px dashed var(--cy);border-radius:14px;padding:14px 18px;text-align:center;font-size:21px;margin:14px 0;font-family:'Space Grotesk'}
+.formula small{display:block;font-family:'Hind Siliguri';font-size:14px;color:var(--mut)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+.mini{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:16px}
+.mini h4{margin-bottom:4px}
+.mini p,.mini li{font-size:15.5px;color:#cfd9fb}
+.remember{border-left:5px solid var(--gr);background:rgba(52,211,153,.09);border-radius:0 14px 14px 0;padding:12px 16px;margin:14px 0}
+.mistake{border-left:5px solid var(--rd);background:rgba(251,113,133,.09);border-radius:0 14px 14px 0;padding:12px 16px;margin:14px 0}
+.tryit{border-left:5px solid var(--am);background:rgba(251,191,36,.09);border-radius:0 14px 14px 0;padding:12px 16px;margin:14px 0}
+.sim{background:#081026;border:1px solid var(--line);border-radius:16px;padding:18px;margin:16px 0}
+.sim h4{color:var(--am);margin-bottom:8px;font-size:17px}
+.sim svg{width:100%;height:auto;display:block;background:radial-gradient(600px 260px at 50% 0,#101d4d,#081026);border-radius:12px}
+.ctrl{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:14px}
+.ctrl label{color:var(--mut);font-size:15px}
+input[type=range]{flex:1;min-width:160px;accent-color:var(--am);height:28px}
+.readout{background:#0d1a44;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-top:12px;font-size:16px}
+.readout b{color:var(--am)}
+.btn{background:linear-gradient(135deg,#0891b2,#2563eb);color:#fff;border:0;border-radius:12px;padding:10px 20px;font-family:inherit;font-size:16px;font-weight:600;cursor:pointer}
+.btn:hover{filter:brightness(1.15)}
+.btn.ghost{background:var(--card2);border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15.5px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:#16235a;color:#fff}
+tr.hl td{background:rgba(251,191,36,.16)}
+.doneRow{display:flex;gap:10px;align-items:center;margin-top:18px;color:var(--mut);font-size:15px}
+.doneRow input{width:20px;height:20px;accent-color:var(--gr)}
+.q{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+.q p{font-weight:600;color:#fff}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.opt{background:#0d173f;border:1px solid var(--line);color:var(--txt);border-radius:11px;padding:9px 13px;text-align:left;font-family:inherit;font-size:15.5px;cursor:pointer}
+.opt:hover{border-color:var(--cy)}
+.opt.right{background:rgba(52,211,153,.22);border-color:var(--gr)}
+.opt.wrong{background:rgba(251,113,133,.22);border-color:var(--rd)}
+.why{display:none;margin-top:10px;color:#c9f5e2;font-size:15px}
+details{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:12px 0}
+summary{cursor:pointer;font-weight:600;color:#fff}
+details p,details li{color:#cfd9fb;font-size:15.5px}
+footer{text-align:center;color:var(--mut);padding:34px 18px;border-top:1px solid var(--line);font-size:14.5px}
+#menuBtn{display:none}
+@media(max-width:900px){
+.layout{grid-template-columns:1fr}
+nav.side{position:fixed;inset:64px auto 0 0;width:280px;background:#0a1130;z-index:60;padding:18px;transform:translateX(-105%);transition:transform .25s;max-height:none}
+nav.side.open{transform:none;box-shadow:20px 0 60px rgba(0,0,0,.5)}
+#menuBtn{display:block}
+.grid2,.opts{grid-template-columns:1fr}
+section.topic{padding:20px 16px}
+.heroSvg{opacity:.35}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="hbar">
+<button class="pill" id="menuBtn">☰ অধ্যায়</button>
+<div class="logo">🔦</div>
+<div class="htitle">পদার্থবিজ্ঞান পোর্টাল<small>Class 9–10 Physics • Interactive Learning Portal</small></div>
+<div class="sp"></div>
+<button class="pill" id="fontBtn">অ+ বড় লেখা</button>
+<a class="pill" href="#quiz">✍️ কুইজ</a>
+</div>
+<div id="progWrap"><div id="prog"></div></div>
+</header>
+
+<div class="layout">
+<nav class="side" id="sideNav">
+<input id="search" type="search" placeholder="🔍 টপিক খুঁজুন… যেমন: অবতল">
+<h3>অধ্যায় ৭ (শেষ অংশ)</h3>
+<a href="#ch7" data-t="ch7">৭. তরঙ্গ ও শব্দ — নমুনা প্রশ্ন ও রিভিশন</a>
+<h3>অধ্যায় ৮ • আলোর প্রতিফলন</h3>
+<a href="#t81" data-t="t81">৮.১ আলোর প্রকৃতি</a>
+<a href="#t82" data-t="t82">৮.২ প্রতিফলন ও এর সূত্র</a>
+<a href="#t822" data-t="t822">৮.২.২ মসৃণ ও অমসৃণ পৃষ্ঠ</a>
+<a href="#t83" data-t="t83">৮.৩ আয়না বা দর্পণ</a>
+<a href="#t831" data-t="t831">৮.৩.১ সমতল আয়নায় প্রতিবিম্ব</a>
+<a href="#t84" data-t="t84">৮.৪ গোলীয় আয়না</a>
+<a href="#t85" data-t="t85">৮.৫ উত্তল আয়না</a>
+<a href="#t851" data-t="t851">৮.৫.১ উত্তল আয়নায় প্রতিবিম্ব</a>
+<a href="#t86" data-t="t86">৮.৬ অবতল আয়না</a>
+<a href="#t861" data-t="t861">৮.৬.১ অবতল আয়নায় প্রতিবিম্ব</a>
+<a href="#t87" data-t="t87">৮.৭ বিবর্ধন</a>
+<a href="#t88" data-t="t88">৮.৮ আয়নার ব্যবহার</a>
+<h3>অনুশীলন</h3>
+<a href="#formula-lab" data-t="formula-lab">🧮 সূত্রের ল্যাব (ক্যালকুলেটর)</a>
+<a href="#quiz" data-t="quiz">✍️ MCQ কুইজ</a>
+<a href="#creative" data-t="creative">🧠 সৃজনশীল ও সংক্ষিপ্ত প্রশ্ন</a>
+<a href="#revision" data-t="revision">⚡ এক পাতায় রিভিশন</a>
+</nav>
+
+<main>
+<div class="hero">
+<h1>আলো কীভাবে আয়নায়<br>নিজের ছবি বানায়? 🪞</h1>
+<p>নবম–দশম শ্রেণির পদার্থবিজ্ঞান বইয়ের <b>অষ্টম অধ্যায়: আলোর প্রতিফলন</b> — প্রতিটি টপিক সহজ বাংলায়, চোখে দেখা যায় এমন ইন্টার‌্যাক্টিভ রশ্মিচিত্র (ray diagram) দিয়ে। স্লাইডার টানো, কোণ বদলাও, বস্তু সরাও — প্রতিবিম্ব নিজে নিজে বদলে যাবে!</p>
+<div class="badges">
+<span class="badge">📖 বইয়ের পৃষ্ঠা ২১০–২৪০</span>
+<span class="badge">🎚️ ৭টি ইন্টার‌্যাক্টিভ সিমুলেশন</span>
+<span class="badge">🧮 সূত্রের ক্যালকুলেটর</span>
+<span class="badge">✍️ উত্তরসহ কুইজ</span>
+<span class="badge">🇧🇩 সহজ বাংলা + English term</span>
+</div>
+<svg class="heroSvg" viewBox="0 0 360 220" aria-hidden="true">
+<defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+<line x1="250" y1="15" x2="250" y2="205" stroke="#c7d2fe" stroke-width="5"/>
+<g stroke="#64748b" stroke-width="2"><path d="M250 30 l16 -10M250 60 l16 -10M250 90 l16 -10M250 120 l16 -10M250 150 l16 -10M250 180 l16 -10"/></g>
+<line x1="30" y1="35" x2="248" y2="110" stroke="url(#hg)" stroke-width="4"/>
+<line x1="248" y1="110" x2="30" y2="185" stroke="url(#hg)" stroke-width="4"/>
+<line x1="140" y1="110" x2="300" y2="110" stroke="#f472b6" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="30" cy="35" r="9" fill="#fbbf24"/>
+<text x="120" y="95" fill="#e0e7ff" font-size="15">আপতিত রশ্মি</text>
+<text x="105" y="165" fill="#e0e7ff" font-size="15">প্রতিফলিত রশ্মি</text>
+<text x="262" y="105" fill="#f9a8d4" font-size="14">অভিলম্ব</text>
+</svg>
+</div>
+
+<div class="note">📌 <b>সততা নোট:</b> আপলোড করা PDF-টি পুরো বই নয় — এতে আছে ৩৫ পৃষ্ঠা: সপ্তম অধ্যায়ের শেষের নমুনা প্রশ্ন (পৃষ্ঠা ২০৬–২০৯) আর <b>অষ্টম অধ্যায় পুরোটা</b> (পৃষ্ঠা ২১০–২৪০)। তাই এই পোর্টালে সেই অংশের <b>প্রতিটি টপিক</b> আছে। বাকি অধ্যায়ের পৃষ্ঠা আপলোড করলেই একই পোর্টালে সেগুলো যোগ হয়ে যাবে।</div>
+
+<section class="topic" id="ch7">
+<h2><span class="no">অধ্যায় ৭</span> তরঙ্গ ও শব্দ — শেষ অংশের রিভিশন<span class="sub">Waves and Sound • বইয়ের পৃষ্ঠা ২০৬–২০৯ (নমুনা প্রশ্ন)</span></h2>
+<p>এই PDF-তে সপ্তম অধ্যায়ের মূল পাঠ নেই, আছে শুধু অধ্যায় শেষের প্রশ্ন। তাই এখানে প্রশ্নগুলো সমাধান করতে যে ধারণাগুলো লাগবে, সেগুলো ঝালাই করে নাও।</p>
+<div class="grid2">
+<div class="mini"><h4>🔊 শব্দ কোন ধরনের তরঙ্গ?</h4><p>শব্দ <b class="k">অনুদৈর্ঘ্য তরঙ্গ (longitudinal)</b> — মাধ্যমের কণা তরঙ্গ যেদিকে যায়, সেদিকেই কাঁপে। আর পানির ঢেউ <b class="k">অনুপ্রস্থ (transverse)</b>। শব্দের মাধ্যম লাগবেই; শূন্য মাধ্যমে শব্দ চলে না।</p></div>
+<div class="mini"><h4>🏃 শব্দের বেগ কোথায় বেশি?</h4><p><b class="k">কঠিন &gt; তরল &gt; গ্যাস</b>। কঠিনে কণাগুলো কাছাকাছি, তাই কম্পন দ্রুত ছড়ায়। বাতাসে 0°C তাপমাত্রায় বেগ প্রায় <b class="k">332 m/s</b>, তাপমাত্রা বাড়লে বেগ বাড়ে (প্রতি 1°C-এ প্রায় 0.6 m/s)।</p></div>
+<div class="mini"><h4>🗣️ প্রতিধ্বনি (Echo) কখন শোনা যায়?</h4><p>আমাদের কান দুটি শব্দ আলাদা শুনতে পারে যদি মাঝে অন্তত <b class="k">0.1 সেকেন্ড</b> ব্যবধান থাকে। তাই প্রতিফলক অন্তত <b class="k">প্রায় 16.6–17 m</b> দূরে থাকতে হয়: দূরত্ব = (332 × 0.1) ÷ 2 = 16.6 m।</p></div>
+<div class="mini"><h4>⚡ বৈদ্যুতিক লাইনে মৃত বাদুড় কেন ঝুলে থাকে?</h4><p>বাদুড় একটি তারে দুই পা দিয়ে ঝুললে শরীরের দুই প্রান্তে বিভব পার্থক্য প্রায় শূন্য — তড়িৎপ্রবাহ যায় না। কিন্তু ডানা মেললে অন্য তার ছুঁয়ে ফেলে, তখনই শক খায়। (বইয়ের MCQ-এর ধারণা)</p></div>
+</div>
+<div class="formula">প্রতিধ্বনির সময়&nbsp; t = 2d / v<small>d = প্রতিফলকের দূরত্ব, v = শব্দের বেগ। শব্দ যায় আবার ফিরে আসে — তাই 2d!</small></div>
+<div class="tryit"><b>🧮 বইয়ের সৃজনশীল প্রশ্ন নিজে করো:</b> শীতের সকালে ফারহান দেয়াল থেকে 17.25 m দূরে চিৎকার করে প্রতিধ্বনি শুনল, কিন্তু গরমের দিনে একই জায়গা থেকে শুনল না। কেন?<br>
+<b>ইঙ্গিত:</b> শীতে 10°C → v ≈ 332 + 0.6×10 = 338 m/s → t = 34.5/338 ≈ <b>0.102 s</b> (&gt;0.1, শোনা যাবে)। গরমে 30°C → v ≈ 350 m/s → t = 34.5/350 ≈ <b>0.099 s</b> (&lt;0.1, আলাদা শোনা যাবে না)। তাপমাত্রাই আসল কারণ!</div>
+<label class="doneRow"><input type="checkbox" class="doneBox" data-t="ch7"> এই অংশ পড়া শেষ ✓</label>
+</section>
+
+<section class="topic" id="t81">
+<h2><span class="no">৮.১</span> আলোর প্রকৃতি<span class="sub">Nature of Light • পৃষ্ঠা ২১২–২১৪</span></h2>
+<p>আমরা চেয়ার-টেবিল, গাছপালা, মানুষ দেখি — কিন্তু এগুলো নিজে আলো নয়। এগুলো থেকে <b class="k">প্রতিফলিত আলো</b> আমাদের চোখে পড়ে, রেটিনা থেকে সংকেত মস্তিষ্কে যায়, তখনই আমরা "দেখি"।</p>
+<p>আলো হলো <b class="k">তড়িৎচৌম্বকীয় তরঙ্গ (electromagnetic wave)</b> এবং এটি <b class="k">অনুপ্রস্থ তরঙ্গ</b>। শব্দের মতো এর কোনো মাধ্যম লাগে না — শূন্য মহাশূন্য দিয়েও আলো আসে বলেই আমরা সূর্য-তারা দেখি। তড়িৎচৌম্বকীয় তরঙ্গের তরঙ্গদৈর্ঘ্য কয়েক কিলোমিটার থেকে এক মিটারের ট্রিলিয়ন ভাগের এক ভাগ পর্যন্ত হতে পারে, কিন্তু আমাদের চোখ দেখতে পায় শুধু ছোট্ট একটি অংশ:</p>
+<div class="formula">দৃশ্যমান আলো: 400 nm — 700 nm<small>1 nm = 10⁻⁹ m। 400 nm-এর কম = অতিবেগুনি (UV), 700 nm-এর বেশি = অবলোহিত (IR) — দুটোই চোখে দেখা যায় না।</small></div>
+
+<div class="sim">
+<h4>🎚️ নিজে দেখো: তরঙ্গদৈর্ঘ্য বদলালে রঙ বদলায়</h4>
+<svg viewBox="0 0 720 190" id="specSvg">
+<defs><linearGradient id="rainbow" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#7c3aed"/><stop offset=".18" stop-color="#2563eb"/><stop offset=".38" stop-color="#06b6d4"/><stop offset=".55" stop-color="#22c55e"/><stop offset=".72" stop-color="#eab308"/><stop offset=".88" stop-color="#f97316"/><stop offset="1" stop-color="#dc2626"/>
+</linearGradient></defs>
+<rect x="60" y="70" width="600" height="42" rx="10" fill="url(#rainbow)"/>
+<rect x="60" y="70" width="600" height="42" rx="10" fill="none" stroke="#33448a"/>
+<path id="wavePath" fill="none" stroke="#fff" stroke-width="3"/>
+<line id="specMark" x1="360" y1="55" x2="360" y2="130" stroke="#fff" stroke-width="3"/>
+<circle id="specDot" cx="360" cy="91" r="26" fill="#22c55e" stroke="#fff" stroke-width="3"/>
+<text x="60" y="145" fill="#c4b5fd" font-size="15">400 nm • বেগুনি</text>
+<text x="560" y="145" fill="#fca5a5" font-size="15">700 nm • লাল</text>
+<text x="60" y="40" fill="#aab6e8" font-size="15">← অতিবেগুনি (UV) দেখা যায় না</text>
+<text x="430" y="40" fill="#aab6e8" font-size="15">অবলোহিত (IR) দেখা যায় না →</text>
+</svg>
+<div class="ctrl"><label>তরঙ্গদৈর্ঘ্য λ</label><input type="range" id="specRange" min="380" max="720" value="550"><b class="en" id="specVal">550 nm</b></div>
+<div class="readout" id="specOut"></div>
+</div>
+
+<ul>
+<li><b>চোখের সংবেদনশীলতা:</b> সব রঙে সমান নয় — মাঝখানের সবুজ-হলুদ আলোতে চোখ সবচেয়ে বেশি সংবেদনশীল, প্রান্তের বেগুনি ও লালে কম।</li>
+<li><b>CD-তে রংধনু:</b> CD-র গায়ে খুব সূক্ষ্ম খাঁজ (গ্রেটিং) থাকে, যা সাদা আলোকে রঙে রঙে ভাগ করে দেয়। সূর্যের আলোয় CD ঘোরালেই রঙের খেলা দেখবে।</li>
+<li><b>রিমোটের আলো দেখা যায় না কেন?</b> টিভির রিমোট অবলোহিত (IR) আলো পাঠায়। চোখ দেখে না, কিন্তু মোবাইলের ক্যামেরার CCD সেন্সর IR-ও ধরতে পারে — রিমোট ক্যামেরার দিকে ধরে বোতাম টিপলেই পর্দায় ঝলক দেখবে!</li>
+</ul>
+<div class="remember">💡 <b>মনে রাখো:</b> আলো = তড়িৎচৌম্বকীয় + অনুপ্রস্থ তরঙ্গ, মাধ্যম লাগে না। দৃশ্যমান সীমা <b>400–700 nm</b>।</div>
+<label class="doneRow"><input type="checkbox" class="doneBox" data-t="t81"> এই টপিক পড়া শেষ ✓</label>
+</section>
+
+<section class="topic" id="t82">
+<h2><span class="no">৮.২</span> প্রতিফলন ও প্রতিফলনের সূত্র<span class="sub">Reflection &amp; Laws of Reflection • পৃষ্ঠা ২১৪–২১৭</span></h2>
+<p>আলো এক মাধ্যম থেকে অন্য মাধ্যমে যাওয়ার সময় সীমানায় <b>তিনটি</b> ঘটনা ঘটতে পারে:</p>
+<div class="grid2">
+<div class="mini"><h4>↩️ প্রতিফলন (Reflection)</h4><p>আলোর কিছু অংশ প্রথম মাধ্যমেই <b>ফিরে আসে</b>। আয়নায় নিজেকে দেখা এরই ফল।</p></div>
+<div class="mini"><h4>↪️ প্রতিসরণ (Refraction)</h4><p>আলোর কিছু অংশ দ্বিতীয় মাধ্যমে <b>ঢুকে যায়</b>, সাধারণত দিক বদলে। (পরের অধ্যায়ের বিষয়)</p></div>
+<div class="mini"><h4>🌑 শোষণ (Absorption)</h4><p>আলোর কিছু অংশ সীমানায় <b>শোষিত</b> হয়। কোন রঙ শোষিত হবে, সেটাই বস্তুর রঙ ঠিক করে (নিচে দেখো)।</p></div>
+<div class="mini"><h4>🪟 জানালার কাচে মুখ দেখা যায় কেন?</h4><p>সাধারণ কাচে মাত্র <b>4–5%</b> আলো প্রতিফলিত হয়, বাকিটা ভেতরে চলে যায়। কিন্তু আপতন কোণ খুব বড় (80°–90°, প্রায় পাশ থেকে তাকালে) হলে প্রতিফলন অনেক বেড়ে যায় — এটাই ফ্রেনেল (Fresnel) সূত্রের কথা। তাই পাশ থেকে জানালায় নিজের মুখ স্পষ্ট দেখা যায়!</p></div>
+</div>
+
+<h3>📐 প্রতিফলনের দুটি সূত্র</h3>
+<p>আগে তিনটি শব্দ চিনে নাও: যে রশ্মি এসে পড়ে = <b class="k">আপতিত রশ্মি</b>, যেটি ফিরে যায় = <b class="k">প্রতিফলিত রশ্মি</b>, আর আপতন বিন্দুতে পৃষ্ঠের উপর লম্ব রেখা = <b class="k">অভিলম্ব (normal)</b>। অভিলম্বের সাথে আপতিত রশ্মির কোণ = আপতন কোণ (θᵢ), প্রতিফলিত রশ্মির কোণ = প্রতিফলন কোণ (θᵣ)।</p>
+<div class="formula">সূত্র ১: আপতিত রশ্মি, প্রতিফলিত রশ্মি ও অভিলম্ব — একই সমতলে থাকে<br>সূত্র ২: θᵢ = θᵣ<small>আপতন কোণ সবসময় প্রতিফলন কোণের সমান। কোণ মাপা হয় অভিলম্ব থেকে, পৃষ্ঠ থেকে নয়!</small></div>
+
+<div class="sim">
+<h4>🎚️ নিজে দেখো: আপতন কোণ বদলাও, প্রতিফলন কোণ নিজে মিলে যাবে</h4>
+<svg viewBox="0 0 720 320" id="reflSvg">
+<line x1="60" y1="255" x2="660" y2="255" stroke="#c7d2fe" stroke-width="5"/>
+<g stroke="#64748b" stroke-width="2" id="hatch"></g>
+<line x1="360" y1="255" x2="360" y2="35" stroke="#f472b6" stroke-width="2.5" stroke-dasharray="8 6"/>
+<line id="rayIn" stroke="#fbbf24" stroke-width="4"/>
+<line id="rayOut" stroke="#22d3ee" stroke-width="4"/>
+<path id="arcIn" fill="none" stroke="#fbbf24" stroke-width="2.5"/>
+<path id="arcOut" fill="none" stroke="#22d3ee" stroke-width="2.5"/>
+<circle cx="360" cy="255" r="6" fill="#fff"/>
+<text x="368" y="50" fill="#f9a8d4" font-size="16">অভিলম্ব</text>
+<text x="300" y="292" fill="#c7d2fe" font-size="16">আয়নার পৃষ্ঠ</text>
+<text id="lblIn" fill="#fcd34d" font-size="17" font-weight="bold"></text>
+<text id="lblOut" fill="#67e8f9" font-size="17" font-weight="bold"></text>
+</svg>
+<div class="ctrl"><label>আপতন কোণ θᵢ</label><input type="range" id="reflRange" min="0" max="85" value="40"><b class="en" id="reflVal">40°</b></div>
+<div class="readout" id="reflOut"></div>
+</div>
+
+<h3>🌹 বস্তুর রঙ আসে কোথা থেকে? (শোষণের খেলা)</h3>
+<p>সাদা আলোতে আসলে সব রঙ মিশে থাকে। লাল গোলাপ সাদা আলোর <b>লাল ছাড়া সব রঙ শোষণ</b> করে, শুধু লাল প্রতিফলিত করে — তাই গোলাপ লাল। সবুজ পাতা শুধু সবুজ ফেরত পাঠায়। সাদা বস্তু সব রঙ ফেরত পাঠায়, কালো বস্তু সব শোষণ করে।</p>
+<div class="tryit"><b>🤔 ভাবো তো:</b> লাল আলোতে সবুজ পাতা কেমন দেখাবে? পাতা শুধু সবুজ প্রতিফলিত করতে পারে, কিন্তু লাল আলোতে সবুজই নেই — তাই পাতা থেকে কোনো আলো চোখে আসবে না, পাতা দেখাবে <b>কালো</b>! একই কারণে সবুজ আলোতে লাল গোলাপও কালো দেখায়।</div>
+<div class="mistake">⚠️ <b>সাধারণ ভুল:</b> আপতন কোণ পৃষ্ঠের সাথে মাপা নয় — সবসময় <b>অভিলম্বের</b> সাথে। রশ্মি লম্বভাবে (0°) পড়লে একই পথে ফিরে আসে।</div>
+<label class="doneRow"><input type="checkbox" class="doneBox" data-t="t82"> এই টপিক পড়া শেষ ✓</label>
+</section>
+
+<section class="topic" id="t822">
+<h2><span class="no">৮.২.২</span> মসৃণ ও অমসৃণ পৃষ্ঠে প্রতিফলন<span class="sub">Regular vs Diffuse Reflection • পৃষ্ঠা ২১৮</span></h2>
+<p>প্রতিটি রশ্মিই প্রতিফলনের সূত্র মানে। তবু আয়নায় মুখ দেখা যায়, দেয়ালে যায় না — কেন? কারণ পৃষ্ঠের মসৃণতা।</p>
+<div class="sim">
+<h4>🎚️ নিজে দেখো: পৃষ্ঠ বদলালে সমান্তরাল রশ্মির কী হয়?</h4>
+<svg viewBox="0 0 720 300" id="roughSvg"></svg>
+<div class="ctrl">
+<button class="btn" id="smoothBtn">🪞 মসৃণ পৃষ্ঠ (আয়না)</button>
+<button class="btn ghost" id="roughBtn">🧱 অমসৃণ পৃষ্ঠ (দেয়াল)</button>
+</div>
+<div class="readout" id="roughOut"></div>
+</div>
+<div class="grid2">
+<div class="mini"><h4>🪞 নিয়মিত প্রতিফলন</h4><p>মসৃণ পৃষ্ঠে সমান্তরাল রশ্মি প্রতিফলনের পরেও <b>সমান্তরাল</b> থাকে → স্পষ্ট প্রতিবিম্ব তৈরি হয়।</p></div>
+<div class="mini"><h4>🧱 ব্যাপ্ত প্রতিফলন (Diffuse)</h4><p>অমসৃণ পৃষ্ঠে প্রতিটি বিন্দুতে অভিলম্বের দিক আলাদা, তাই রশ্মি <b>চারদিকে ছড়িয়ে</b> পড়ে → প্রতিবিম্ব হয় না, কিন্তু বস্তুটাকে সব দিক থেকে দেখা যায়। বই পড়তে পারাটাই ব্যাপ্ত প্রতিফলনের কৃতিত্ব!</p></div>
+</div>
+<label class="doneRow"><input type="checkbox" class="doneBox" data-t="t822"> এই টপিক পড়া শেষ ✓</label>
+</section>
+
+<section class="topic" id="t83">
+<h2><span class="no">৮.৩</span> আয়না বা দর্পণ<span class="sub">Mirror • পৃষ্ঠা ২১৮</span></h2>
+<p>সাধারণ আয়না বানানো হয় কাচের <b>পেছনে</b> প্রতিফলক ধাতুর (রুপা/অ্যালুমিনিয়াম) প্রলেপ দিয়ে। আলো কাচ পেরিয়ে ধাতব পৃষ্ঠ থেকে প্রতিফলিত হয়ে মূল প্রতিবিম্ব বানায়। তবে কাচের সামনের পৃষ্ঠ থেকেও প্রায় <b class="k">4%</b> আলো প্রতিফলিত হয় — তাই খুব কাছ থেকে তাকালে মূল ছবির পাশে হালকা দ্বিতীয় ছবি (ghost image) দেখা যেতে পারে।</p>
+<p>টেলিস্কোপের মতো নির্ভুল যন্ত্রে এই দ্বিতীয় ছবি চলবে না। সেখানে ধাতব প্রলেপ দেওয়া হয় কাচের <b>সামনের</b> পৃষ্ঠে — প্রায় <b class="k">96%</b> আলো প্রতিফলিত হয়, একটাই ঝকঝকে প্রতিবিম্ব পাওয়া যায়।</p>
+<div class="remember">💡 <b>মনে রাখো:</b> ঘরের আয়না = প্রলেপ পেছনে (হালকা ghost image সম্ভব)। অপটিক্যাল আয়না = প্রলেপ সামনে (একটাই স্পষ্ট ছবি)।</div>
+<label class="doneRow"><input type="checkbox" class="doneBox" data-t="t83"> এই টপিক পড়া শেষ ✓</label>
+</section>
+
+<section class="topic" id="t831">
+<h2><span class="no">৮.৩.১</span> সমতল আয়নায় প্রতিবিম্ব<span class="sub">Image in a Plane Mirror • পৃষ্ঠা ২১৯–২২৩</span></h2>
+<p>আয়নার সামনে দাঁড়ালে মনে হয় তুমি আয়নার <b>পেছনে</b> দাঁড়িয়ে আছ। আসলে সেখানে কোনো আলো যায়ই না — প্রতিফলিত রশ্মিগুলোকে পেছনে বাড়িয়ে দিলে তারা যেখানে মিলিত হয়, সেখানেই প্রতিবিম্ব "দেখা" যায়। এমন প্রতিবিম্বকে বলে <b class="k">অবাস্তব প্রতিবিম্ব (virtual image)</b> — পর্দায় ধরা যায় না। বিপরীতে, যেখানে সত্যি সত্যি আলো মিলিত হয় সেটা <b class="k">বাস্তব প্রতিবিম্ব (real image)</b>, পর্দায় ধরা যায়।</p>
+
+<div class="sim">
+<h4>🎚️ নিজে দেখো: বস্তু সরাও, প্রতিবিম্বও সমান দূরত্বে সরে</h4>
+<svg viewBox="0 0 720 300" id="planeSvg">
+<line x1="430" y1="25" x2="430" y2="275" stroke="#c7d2fe" stroke-width="5"/>
+<g stroke="#64748b" stroke-width="2"><path d="M430 45 l18 -12M430 85 l18 -12M430 125 l18 -12M430 165 l18 -12M430 205 l18 -12M430 245 l18 -12"/></g>
+<line x1="40" y1="255" x2="690" y2="255" stroke="#33448a" stroke-width="2" stroke-dasharray="6 6"/>
+<g id="planeObj"></g><g id="planeImg" opacity=".55"></g><g id="planeRays"></g>
+<text x="400" y="20" fill="#c7d2fe" font-size="16">সমতল আয়না</text>
+<text id="planeDist" x="60" y="290" fill="#fcd34d" font-size="16"></text>
+</svg>
+<div class="ctrl"><label>আয়না থেকে বস্তুর দূরত্ব</label><input type="range" id="planeRange" min="30" max="170" value="100"><b class="en" id="planeVal">100 cm</b></div>
+<div class="readout" id="planeOut"></div>
+</div>
+
+<h3>✅ সমতল আয়নার প্রতিবিম্বের ৫টি বৈশিষ্ট্য (পরীক্ষায় আসবেই)</h3>
+<ul>
+<li>(ক) আয়না থেকে প্রতিবিম্বের দূরত্ব = বস্তুর দূরত্বের <b>সমান</b></li>
+<li>(খ) প্রতিবিম্ব <b>অবাস্তব</b> (পর্দায় ধরা যায় না)</li>
+<li>(গ) প্রতিবিম্ব <b>সোজা</b> (erect)</li>
+<li>(ঘ) প্রতিবিম্বের আকার বস্তুর আকারের <b>সমান</b></li>
+<li>(ঙ) <b>পার্শ্বীয় উল্টানো (lateral inversion):</b> ডান-বাম উল্টে যায় — ডান হাতকে বাম হাত মনে হয়, কিন্তু মাথা-পা উল্টায় না!</li>
+</ul>
+<p><b>কেন সমান দূরত্ব?</b> জ্যামিতি দিয়ে প্রমাণ করা যায়: বস্তুর একটি বিন্দু থেকে দুটি রশ্মি নিলে বস্তু-পাশের ত্রিভুজ আর প্রতিবিম্ব-পাশের ত্রিভুজ সর্বসম (congruent) হয়, কারণ আপতন কোণ = প্রতিফলন কোণ। তাই XP = X′P।</p>
+
+<div class="grid2">
+<div class="mini"><h4>🧍 পুরো শরীর দেখতে আয়না কত বড়?</h4><p>অবাক করা উত্তর: তোমার উচ্চতার <b>মাত্র অর্ধেক</b>! 1.5 m লম্বা মানুষের জন্য 0.75 m আয়নাই যথেষ্ট — তুমি 1 m দূরে দাঁড়াও বা 10 m দূরে, আয়নার মাপ বদলায় না। কারণ চোখ থেকে মাথা ও পায়ের রশ্মি আয়নায় ঠিক মাঝামাঝি বিন্দুতে পড়ে।</p></div>
+<div class="mini"><h4>🎨 ক্যালাইডোস্কোপ (Kaleidoscope)</h4><p>তিনটি আয়নার ফালি ত্রিভুজ আকারে জোড়া দিয়ে ভেতরে রঙিন পুঁতি দিলে প্রতিফলনের প্রতিফলনে অসাধারণ নকশা তৈরি হয়। কাচ কেটে নিজে বানানো যায় (বইয়ের "নিজে করো")।</p></div>
+<div class="mini"><h4>📐 দুটি আয়না 60° কোণে</h4><p>একটিতে 60° কোণে আলো ফেললে দ্বিতীয় আয়নায় আপতন হবে 30°... রশ্মি শেষ পর্যন্ত ঠিক <b>বিপরীত দিকে</b> ফিরে যায়। আর দুটি আয়না পরস্পর <b>লম্ব (90°)</b> রাখলে দুইবার প্রতিফলনে ডান-বাম আবার ঠিক হয়ে যায় — তখন নিজেকে অন্যের চোখে যেমন দেখায়, তেমন দেখবে!</p></div>
+<div class="mini"><h4>📷 পিনহোল ক্যামেরা</h4><p>বোর্ডে ছোট্ট ছিদ্র করে সামনে মোমবাতি, পেছনে সাদা কাগজ রাখলে কাগজে মোমবাতির <b>বাস্তব, উল্টো</b> প্রতিবিম্ব পড়ে। ছিদ্র থেকে কাগজ সরালে ছবি বড়-ছোট হয়। এটাই ক্যামেরার মূল ধারণা!</p></div>
+</div>
+
+<div class="sim">
+<h4>🎚️ নিজে দেখো: দুটি আয়নার কোণ বদলালে কয়টি প্রতিবিম্ব?</h4>
+<svg viewBox="0 0 720 280" id="twoMirrorSvg"></svg>
+<div class="ctrl"><label>আয়না দুটির মাঝের কোণ θ</label><input type="range" id="twoRange" min="30" max="180" step="30" value="60"><b class="en" id="twoVal">60°</b></div>
+<div class="readout" id="twoOut"></div>
+</div>
+<div class="formula">প্রতিবিম্বের সংখ্যা n = 360°/θ − 1<small>θ = 60° হলে n = 5টি, θ = 90° হলে n = 3টি, θ = 180° (সমান্তরাল) হলে অসীম!</small></div>
+<label class="doneRow"><input type="checkbox" class="doneBox" data-t="t831"> এই টপিক পড়া শেষ ✓</label>
+</section>
+
+<section class="topic" id="t84">
+<h2><span class="no">৮.৪</span> গোলীয় আয়না<span class="sub">Spherical Mirror • পৃষ্ঠা ২২৩–২২৪</span></h2>
+<p>একটি ফাঁপা গোলকের একটা অংশ কেটে নিয়ে তার এক পৃষ্ঠে ধাতব প্রলেপ দিলেই <b class="k">গোলীয় আয়না</b> তৈরি। কোন পৃষ্ঠে প্রলেপ, তার উপর নির্ভর করে দুই ধরনের:</p>
+<div class="grid2">
+<div class="mini"><h4>🥄 অবতল আয়না (Concave)</h4><p>ভেতরের বাঁকানো পৃষ্ঠ প্রতিফলক — চামচের <b>ভেতরের</b> দিক। কাছে মুখ নিলে বড় দেখায়, দূরে নিলে উল্টো দেখায়!</p></div>
+<div class="mini"><h4>🥄 উত্তল আয়না (Convex)</h4><p>বাইরের ফোলা পৃষ্ঠ প্রতিফলক — চামচের <b>পেছনের</b> দিক। সবসময় ছোট ও সোজা দেখায়।</p></div>
+</div>
+<h3>🔤 চেনা শব্দগুলো</h3>
+<ul>
+<li><b class="k">মেরু (Pole, P):</b> আয়নার ঠিক মাঝখানের বিন্দু</li>
+<li><b class="k">বক্রতার কেন্দ্র (Centre of Curvature, C/O):</b> যে গোলকের অংশ আয়নাটি, তার কেন্দ্র</li>
+<li><b class="k">বক্রতার ব্যাসার্ধ (r):</b> ওই গোলকের ব্যাসার্ধ, PC = r</li>
+<li><b class="k">প্রধান অক্ষ (Principal Axis):</b> মেরু ও বক্রতার কেন্দ্র দিয়ে যাওয়া সরলরেখা</li>
+<li><b class="k">ফোকাস বিন্দু (Focus, F):</b> প্রধান অক্ষের সমান্তরাল রশ্মি প্রতিফলনের পর যেখানে মিলিত হয় (বা যেখান থেকে আসছে বলে মনে হয়)</li>
+<li><b class="k">ফোকাস দূরত্ব (f):</b> মেরু থেকে ফোকাসের দূরত্ব, PF = f</li>
+</ul>
+<div class="formula">f = r / 2<small>ফোকাস দূরত্ব = বক্রতার ব্যাসার্ধের অর্ধেক। সমতল আয়নাকে অসীম ব্যাসার্ধের গোলীয় আয়না ধরলে f = অসীম!</small></div>
+<label class="doneRow"><input type="checkbox" class="doneBox" data-t="t84"> এই টপিক পড়া শেষ ✓</label>
+</section>
+
+<section class="topic" id="t85">
+<h2><span class="no">৮.৫</span> উত্তল আয়না<span class="sub">Convex Mirror • পৃষ্ঠা ২২৪–২২৫</span></h2>
+<p>উত্তল আয়নায় প্রধান অক্ষের সমান্তরাল রশ্মি পড়লে প্রতিফলিত রশ্মিগুলো <b>ছড়িয়ে পড়ে</b> (অপসারী হয়)। এগুলোকে পেছনে বাড়ালে আয়নার পেছনের একটি বিন্দু থেকে আসছে বলে মনে হয় — সেটাই উত্তল আয়নার <b class="k">ফোকাস বিন্দু F</b> (অবাস্তব ফোকাস)। জ্যামিতি দিয়ে দেখানো যায় PF ≈ r/2।</p>
+<div class="tryit"><b>🥄 নিজে পরীক্ষা করো:</b> চকচকে চামচের পেছনে মুখ দেখো — ছোট, সোজা। চামচ দূরে সরালে মুখ আরও ছোট হয়। ঠিক এই আচরণই উত্তল আয়নার প্রতিবিম্বের বৈশিষ্ট্য।</div>
+<label class="doneRow"><input type="checkbox" class="doneBox" data-t="t85"> এই টপিক পড়া শেষ ✓</label>
+</section>
+
+<section class="topic" id="t851">
+<h2><span class="no">৮.৫.১</span> উত্তল আয়নায় প্রতিবিম্ব<span class="sub">Image in a Convex Mirror • পৃষ্ঠা ২২৫–২২৭</span></h2>
+<h3>✏️ রশ্মি আঁকার ৩টি সহজ নিয়ম</h3>
+<ul>
+<li><b>নিয়ম ১:</b> বক্রতার কেন্দ্র C-এর দিকে যাওয়া রশ্মি লম্বভাবে পড়ে, তাই <b>একই পথে ফিরে আসে</b>।</li>
+<li><b>নিয়ম ২:</b> প্রধান অক্ষের <b>সমান্তরাল</b> রশ্মি প্রতিফলনের পর এমনভাবে যায়, যেন <b>F থেকে</b> আসছে।</li>
+<li><b>নিয়ম ৩:</b> F-এর দিকে যাওয়া রশ্মি প্রতিফলনের পর <b>সমান্তরাল</b> হয়ে যায়।</li>
+</ul>
+<p>বস্তুর মাথা থেকে যেকোনো দুটি রশ্মি আঁকলেই তাদের পেছনের বর্ধিতাংশ যেখানে মিলবে, সেখানেই প্রতিবিম্বের মাথা।</p>
+
+<div class="sim">
+<h4>🎚️ নিজে দেখো: উত্তল আয়নায় বস্তু সরাও (f = 12 cm)</h4>
+<svg viewBox="0 0 720 300" id="convexSvg"></svg>
+<div class="ctrl"><label>বস্তুর দূরত্ব u</label><input type="range" id="convexRange" min="8" max="60" value="30"><b class="en" id="convexVal">30 cm</b></div>
+<div class="readout" id="convexOut"></div>
+</div>
+
+<h3>✅ উত্তল আয়নার প্রতিবিম্ব সবসময়—</h3>
+<ul>
+<li>(ক) মেরু P ও ফোকাস F-এর <b>মাঝখানে</b> (আয়নার পেছনে) তৈরি হয়; বস্তু যত দূরে, প্রতিবিম্ব F-এর তত কাছে</li>
+<li>(খ) <b>অবাস্তব</b></li>
+<li>(গ) <b>সোজা</b></li>
+<li>(ঘ) <b>ছোট</b> — বস্তু যত দূরে যাবে, প্রতিবিম্ব তত ছোট হবে</li>
+</ul>
+<div class="remember">💡 <b>এক লাইনে:</b> উত্তল আয়না = সবসময় <b>অবাস্তব + সোজা + ছোট</b> প্রতিবিম্ব। কোনো ব্যতিক্রম নেই!</div>
+<label class="doneRow"><input type="checkbox" class="doneBox" data-t="t851"> এই টপিক পড়া শেষ ✓</label>
+</section>
+
+<section class="topic" id="t86">
+<h2><span class="no">৮.৬</span> অবতল গোলীয় আয়না<span class="sub">Concave Mirror • পৃষ্ঠা ২২৭–২২৯</span></h2>
+<p>চামচের ভেতরের দিকে মুখ খুব কাছে নিলে মুখ <b>বড় ও সোজা</b> দেখায় — সমতল বা উত্তল আয়নায় যা কখনো হয় না! আবার আঙুল ধীরে ধীরে দূরে সরালে একসময় প্রতিবিম্ব <b>উল্টো</b> হয়ে যায়। এই দুই আচরণই অবতল আয়নার জাদু।</p>
+<p>অবতল আয়নায় প্রধান অক্ষের সমান্তরাল রশ্মি প্রতিফলনের পর সত্যি সত্যি একটি বিন্দুতে <b>মিলিত হয়</b> — সেটাই <b class="k">বাস্তব ফোকাস বিন্দু F</b>, আর PF = f = r/2। ফোকাসে কাগজ ধরলে সূর্যের আলো এক বিন্দুতে জমে কাগজ পুড়েও যেতে পারে!</p>
+<div class="mistake">⚠️ <b>সাধারণ ভুল:</b> "অবতল আয়না মানেই বড় ছবি" — না! বড় ছবি হয় শুধু বস্তু ফোকাসের <b>ভেতরে</b> থাকলে। ফোকাসের বাইরে গেলেই ছবি উল্টো, আর দূরে গেলে ছোটও হয়। নিচের সিমুলেশনে নিজে দেখো।</div>
+<label class="doneRow"><input type="checkbox" class="doneBox" data-t="t86"> এই টপিক পড়া শেষ ✓</label>
+</section>
+
+<section class="topic" id="t861">
+<h2><span class="no">৮.৬.১</span> অবতল আয়নায় প্রতিবিম্ব<span class="sub">Image in a Concave Mirror • পৃষ্ঠা ২২৯–২৩৩</span></h2>
+<h3>✏️ রশ্মি আঁকার ৩টি নিয়ম (উত্তলের উল্টো মনে রাখো)</h3>
+<ul>
+<li><b>নিয়ম ১:</b> বক্রতার কেন্দ্র C দিয়ে যাওয়া রশ্মি <b>একই পথে ফিরে আসে</b>।</li>
+<li><b>নিয়ম ২:</b> প্রধান অক্ষের <b>সমান্তরাল</b> রশ্মি প্রতিফলনের পর <b>F দিয়ে</b> যায়।</li>
+<li><b>নিয়ম ৩:</b> <b>F দিয়ে</b> আসা রশ্মি প্রতিফলনের পর <b>সমান্তরাল</b> হয়ে যায়।</li>
+</ul>
+
+<div class="sim">
+<h4>🎚️ সবচেয়ে গুরুত্বপূর্ণ সিমুলেশন: অবতল আয়নায় বস্তু সরাও (f = 12 cm, C = 24 cm)</h4>
+<svg viewBox="0 0 720 320" id="concaveSvg"></svg>
+<div class="ctrl"><label>বস্তুর দূরত্ব u</label><input type="range" id="concaveRange" min="5" max="55" value="36"><b class="en" id="concaveVal">36 cm</b></div>
+<div class="readout" id="concaveOut"></div>
+<p style="color:var(--mut);font-size:14.5px;margin-top:8px">👉 স্লাইডার টেনে বস্তুকে C (24 cm) ও F (12 cm) পার করাও। 12 cm-এর ভেতরে ঢুকলেই প্রতিবিম্ব আয়নার পেছনে চলে যাবে, সোজা ও বড় হবে!</p>
+</div>
+
+<h3>📋 বস্তুর অবস্থান অনুযায়ী প্রতিবিম্ব (বইয়ের টেবিল, পৃষ্ঠা ২৩২)</h3>
+<table id="concaveTable">
+<tr><th>বস্তুর অবস্থান</th><th>প্রতিবিম্বের অবস্থান</th><th>প্রতিবিম্বের বৈশিষ্ট্য</th></tr>
+<tr data-zone="inf"><td>অসীম দূরত্বে</td><td>ফোকাস F-এ</td><td>বাস্তব, উল্টো, বিন্দুর মতো ছোট</td></tr>
+<tr data-zone="beyondC"><td>বক্রতার কেন্দ্র C-এর বাইরে</td><td>F ও C-এর মাঝে</td><td>বাস্তব, উল্টো, ছোট</td></tr>
+<tr data-zone="atC"><td>বক্রতার কেন্দ্র C-তে</td><td>C-তেই</td><td>বাস্তব, উল্টো, সমান আকার</td></tr>
+<tr data-zone="betweenCF"><td>C ও F-এর মাঝে</td><td>C-এর বাইরে</td><td>বাস্তব, উল্টো, বড়</td></tr>
+<tr data-zone="atF"><td>ফোকাস F-এ</td><td>অসীম দূরত্বে</td><td>কোনো প্রতিবিম্ব তৈরি হয় না</td></tr>
+<tr data-zone="insideF"><td>F ও মেরু P-এর মাঝে</td><td>আয়নার পেছনে</td><td>অবাস্তব, সোজা, বড়</td></tr>
+</table>
+<p>লক্ষ করো: বস্তু ও প্রতিবিম্ব জায়গা <b>বদলাবদলি</b> করতে পারে — বস্তু যেখানে রাখলে প্রতিবিম্ব যেখানে হয়, বস্তু সেখানে রাখলে প্রতিবিম্ব আগের জায়গায় হবে।</p>
+
+<div class="formula">1/u + 1/v = 1/f<small>u = বস্তুর দূরত্ব, v = প্রতিবিম্বের দূরত্ব, f = ফোকাস দূরত্ব। রশ্মি না এঁকেও এই এক সূত্রেই সব হিসাব!</small></div>
+<div class="tryit"><b>🧮 উদাহরণ:</b> অবতল আয়নার f = 15 cm, বস্তু u = 30 cm দূরে। তাহলে 1/v = 1/15 − 1/30 = 1/30 → <b>v = 30 cm</b>। বস্তু ঠিক C-তে (2f) আছে বলে প্রতিবিম্বও C-তে, সমান আকারের, উল্টো ও বাস্তব।</div>
+<div class="remember">💡 <b>মনে রাখো:</b> বাস্তব প্রতিবিম্বে সত্যিকারের আলো মিলিত হয়, তাই <b>পর্দায় ধরা যায়</b>। সমতল আয়নার অবাস্তব ছবি পর্দায় ধরা যায় না — কিন্তু অবতল আয়নার বাস্তব ছবি যায়!</div>
+<label class="doneRow"><input type="checkbox" class="doneBox" data-t="t861"> এই টপিক পড়া শেষ ✓</label>
+</section>
+
+<section class="topic" id="t87">
+<h2><span class="no">৮.৭</span> বিবর্ধন<span class="sub">Magnification • পৃষ্ঠা ২৩৪</span></h2>
+<p>প্রতিবিম্ব বস্তুর চেয়ে কত গুণ বড় বা ছোট, সেটাই <b class="k">বিবর্ধন (magnification, m)</b>।</p>
+<div class="formula">m = l′ / l<small>l′ = প্রতিবিম্বের দৈর্ঘ্য, l = বস্তুর দৈর্ঘ্য। m &gt; 1 হলে বড়, m &lt; 1 হলে ছোট, m = 1 হলে সমান।</small></div>
+<p>টেলিস্কোপে দূরের বস্তু খালি চোখে যতটুকু দেখায়, টেলিস্কোপে তার চেয়ে যত গুণ বড় দেখায় — সেটাই টেলিস্কোপের বিবর্ধন। দূরত্ব দিয়েও বিবর্ধন বের করা যায়: <b class="k">m = v/u</b> (প্রতিবিম্বের দূরত্ব ÷ বস্তুর দূরত্ব)।</p>
+<div class="tryit"><b>🧮 বইয়ের সৃজনশীল প্রশ্নের হিসাব:</b> 2 cm লম্বা কাঠির প্রতিবিম্ব প্রথমে 3.5 গুণ, পরে 6 গুণ বড় দেখা গেল। প্রতিবিম্বের দৈর্ঘ্য = 2 × 3.5 = <b>7 cm</b> এবং 2 × 6 = <b>12 cm</b>। এত বড় সোজা ছবি পেতে হলে কাঠিকে অবতল আয়নার ফোকাসের ভেতরে রাখতে হয়, আর আরও বড় করতে ফোকাসের আরও কাছে নিতে হয়।</div>
+<label class="doneRow"><input type="checkbox" class="doneBox" data-t="t87"> এই টপিক পড়া শেষ ✓</label>
+</section>
+
+<section class="topic" id="t88">
+<h2><span class="no">৮.৮</span> আয়নার ব্যবহার<span class="sub">Use of Mirrors • পৃষ্ঠা ২৩৪–২৩৬</span></h2>
+<div class="grid2">
+<div class="mini"><h4>🪞 ৮.৮.১ সমতল আয়না</h4><p>প্রতিদিনের আয়না। ডান-বাম উল্টে যায় বলে দুটি আয়না <b>90°</b> কোণে রাখলে দুইবার প্রতিফলনে ডান-বাম আবার ঠিক হয় — নিজেকে অন্যরা যেভাবে দেখে, সেভাবে দেখা যায়।</p></div>
+<div class="mini"><h4>🚗 ৮.৮.২ উত্তল আয়না</h4><p>গাড়ির <b>রিয়ার-ভিউ আয়না</b>: ছোট ও সোজা ছবি দেয়, কিন্তু অনেক <b>বড় এলাকা</b> একসাথে দেখা যায়। চালক পেছনের অনেকটা রাস্তা এক নজরে দেখতে পান। সতর্কতা: বস্তু আয়নায় যত কাছে মনে হয়, আসলে তার চেয়ে কাছে থাকে!</p></div>
+<div class="mini"><h4>🔭 ৮.৮.৩ অবতল আয়না — টেলিস্কোপ</h4><p>পৃথিবীর সবচেয়ে বড় টেলিস্কোপগুলোতে বিশাল অবতল আয়না দূরের তারার ক্ষীণ আলো <b>এক বিন্দুতে জমা</b> করে। আয়না যত বড়, তত বেশি আলো, তত স্পষ্ট ছবি।</p></div>
+<div class="mini"><h4>🔦 ৮.৮.৩ অবতল আয়না — টর্চ ও সার্চলাইট</h4><p>বাল্বকে ঠিক <b>ফোকাস F-এ</b> রাখলে প্রতিফলিত আলো <b>সমান্তরাল রশ্মিগুচ্ছ</b> হয়ে অনেক দূরে যায়। গাড়ির হেডলাইট, টর্চ, জাহাজের সার্চলাইট — সবখানেই এই কৌশল।</p></div>
+<div class="mini"><h4>🪒 ৮.৮.৩ অবতল আয়না — শেভিং ও ডেন্টিস্ট</h4><p>মুখ/দাঁত ফোকাসের <b>ভেতরে</b> থাকলে বড়, সোজা, অবাস্তব ছবি পাওয়া যায় — খুঁটিনাটি দেখতে সুবিধা।</p></div>
+<div class="mini"><h4>⛰️ ৮.৮.৪ পাহাড়ি রাস্তার অদৃশ্য বাঁক</h4><p>বাঁকের অন্য পাশ দেখা যায় না বলে সেখানে বড় <b>উত্তল আয়না</b> বসানো হয়। উল্টো দিক থেকে আসা গাড়ি আগেভাগে দেখা যায়, দুর্ঘটনা কমে।</p></div>
+</div>
+<div class="sim">
+<h4>🎚️ নিজে দেখো: বাল্ব ফোকাসে রাখলেই সমান্তরাল রশ্মি (টর্চের রহস্য)</h4>
+<svg viewBox="0 0 720 260" id="torchSvg"></svg>
+<div class="ctrl"><label>বাল্বের অবস্থান (মেরু থেকে)</label><input type="range" id="torchRange" min="4" max="30" value="12"><b class="en" id="torchVal">12 cm</b></div>
+<div class="readout" id="torchOut"></div>
+</div>
+<label class="doneRow"><input type="checkbox" class="doneBox" data-t="t88"> এই টপিক পড়া শেষ ✓</label>
+</section>
+
+<section class="topic" id="formula-lab">
+<h2><span class="no">🧮</span> সূত্রের ল্যাব<span class="sub">Mirror Formula Calculator • 1/u + 1/v = 1/f</span></h2>
+<p>আয়নার ধরন বেছে বস্তুর দূরত্ব (u) আর ফোকাস দূরত্ব (f) বসাও — প্রতিবিম্ব কোথায়, কত বড়, কেমন হবে, সব হিসাব হয়ে যাবে।</p>
+<div class="sim">
+<div class="ctrl">
+<label>আয়না:</label>
+<select id="labType" style="background:#0d1a44;color:#fff;border:1px solid var(--line);border-radius:10px;padding:9px;font-family:inherit;font-size:16px">
+<option value="concave">অবতল (Concave)</option>
+<option value="convex">উত্তল (Convex)</option>
+<option value="plane">সমতল (Plane)</option>
+</select>
+<label>u (cm)</label><input type="number" id="labU" value="30" min="1" style="width:90px;background:#0d1a44;color:#fff;border:1px solid var(--line);border-radius:10px;padding:9px;font-size:16px">
+<label>f (cm)</label><input type="number" id="labF" value="15" min="1" style="width:90px;background:#0d1a44;color:#fff;border:1px solid var(--line);border-radius:10px;padding:9px;font-size:16px">
+<button class="btn" id="labBtn">হিসাব করো</button>
+</div>
+<div class="readout" id="labOut">হিসাব করতে বোতামে চাপ দাও 👆</div>
+</div>
+<div class="grid2">
+<div class="mini"><h4>✏️ নিজে করো (বইয়ের চিত্র ৮.২৯–৮.৩০)</h4><p>XY বস্তুর জন্য রশ্মি এঁকে প্রতিবিম্ব বের করো: (ক) উত্তল আয়নার ফোকাসের ভেতরে বস্তু, (খ) অবতল আয়নার ফোকাসের ভেতরে বস্তু, (গ) অবতল আয়নার ফোকাসের বাইরে বস্তু, (ঘ) অবতল আয়নার দ্বিগুণ ফোকাসের বাইরে বস্তু। তারপর উপরের ক্যালকুলেটরে মিলিয়ে দেখো!</p></div>
+<div class="mini"><h4>🎯 পরীক্ষার টিপস</h4><p>রশ্মিচিত্র আঁকতে সবসময় <b>দুটি</b> রশ্মি যথেষ্ট: একটা সমান্তরাল, একটা C দিয়ে। তীরের মাথা দিতে ভুলো না, আর অবাস্তব রশ্মি <b>ড্যাশ লাইন</b> দিয়ে আঁকো।</p></div>
+</div>
+</section>
+
+<section class="topic" id="quiz">
+<h2><span class="no">✍️</span> MCQ কুইজ<span class="sub">বইয়ের নমুনা প্রশ্নের ধাঁচে • অপশনে চাপ দিলেই উত্তর ও ব্যাখ্যা</span></h2>
+<div id="quizBox"></div>
+<div class="readout" id="scoreOut">স্কোর: 0 / 12 — শুরু করো! 🚀</div>
+<button class="btn ghost" id="quizReset" style="margin-top:12px">↺ আবার শুরু</button>
+</section>
+
+<section class="topic" id="creative">
+<h2><span class="no">🧠</span> সৃজনশীল ও সংক্ষিপ্ত প্রশ্ন<span class="sub">বইয়ের নমুনা প্রশ্ন (পৃষ্ঠা ২৩৯–২৪০) • উত্তরের ইঙ্গিতসহ</span></h2>
+
+<details><summary>সৃজনশীল ১: PQ আয়নার সামনে বস্তু — প্রতিবিম্ব কোথায়, কেমন? (চিত্র ৮.৩৩)</summary>
+<p><b>(ক) প্রতিবিম্ব কাকে বলে?</b> কোনো বস্তু থেকে আসা রশ্মি প্রতিফলনের পর যেখানে মিলিত হয়, বা যেখান থেকে আসছে বলে মনে হয়, সেখানে বস্তুর যে আকৃতি দেখা যায় তাই প্রতিবিম্ব।</p>
+<p><b>(খ) লম্বভাবে আপতিত রশ্মি একই পথে ফিরে আসে কেন?</b> লম্বভাবে পড়লে আপতন কোণ 0°, তাই প্রতিফলন কোণও 0° — রশ্মি নিজের পথেই ফিরে যায়।</p>
+<p><b>(গ) চিত্রে আপতন কোণ 60° হলে প্রতিফলন কোণও 60°</b> (প্রতিফলনের দ্বিতীয় সূত্র)। আয়নার পৃষ্ঠের সাথে কোণ দেওয়া থাকলে অভিলম্বের সাথে কোণ = 90° − ওই কোণ, খেয়াল রেখো।</p>
+<p><b>(ঘ) সমতল আয়নার প্রতিবিম্ব:</b> অবাস্তব, সোজা, সমান আকার, আয়নার পেছনে বস্তুর সমান দূরত্বে, ডান-বাম উল্টানো। রশ্মিচিত্রে ড্যাশ লাইন দিয়ে পেছনে বাড়িয়ে দেখাতে হয়।</p>
+</details>
+
+<details><summary>সৃজনশীল ২: অবতল আয়নায় 2 cm কাঠির 3.5 গুণ ও 6 গুণ প্রতিবিম্ব (পৃষ্ঠা ২৪০)</summary>
+<p><b>(ক) বিবর্ধন কী?</b> প্রতিবিম্বের দৈর্ঘ্য ও বস্তুর দৈর্ঘ্যের অনুপাত, m = l′/l।</p>
+<p><b>(খ) ভিউ মিররে সমতল আয়না ব্যবহার হয় না কেন?</b> সমতল আয়নায় দৃষ্টিক্ষেত্র ছোট — পেছনের অল্প এলাকা দেখা যায়। উত্তল আয়নায় ছবি ছোট হলেও অনেক বড় এলাকা একসাথে দেখা যায়।</p>
+<p><b>(গ) প্রথম ধাপ:</b> প্রতিবিম্বের দৈর্ঘ্য = 2 × 3.5 = 7 cm। বড় ও সোজা বলে এটি অবাস্তব, কাঠি ফোকাসের ভেতরে ছিল।</p>
+<p><b>(ঘ) দ্বিতীয় ধাপে 6 গুণ (12 cm):</b> কাঠিকে ফোকাসের আরও কাছে নেওয়া হয়েছিল — ফোকাসের যত কাছে, অবাস্তব প্রতিবিম্ব তত বড় ও তত দূরে।</p>
+</details>
+
+<details><summary>সংক্ষিপ্ত প্রশ্ন ১: আলোর প্রতিফলন বলতে কী বোঝায়?</summary>
+<p>আলো এক মাধ্যম থেকে অন্য মাধ্যমের সীমানায় এসে প্রথম মাধ্যমেই ফিরে যাওয়ার ঘটনাকে আলোর প্রতিফলন বলে।</p></details>
+<details><summary>সংক্ষিপ্ত প্রশ্ন ২: মৃদু আলোতে গাছের পাতা কালো দেখায় — ব্যাখ্যা করো</summary>
+<p>পাতা সবুজ আলো প্রতিফলিত করে বাকি শোষণ করে। মৃদু আলোতে প্রতিফলিত সবুজ আলোর পরিমাণ এত কম যে চোখের রঙ-সংবেদী কোষ সাড়া দেয় না, তাই পাতা কালো/ধূসর মনে হয়।</p></details>
+<details><summary>সংক্ষিপ্ত প্রশ্ন ৩: বাস্তব বিম্ব বলতে কী বোঝায়?</summary>
+<p>যে প্রতিবিম্বে প্রতিফলিত রশ্মি সত্যি সত্যি মিলিত হয় এবং পর্দায় ধরা যায়, তাকে বাস্তব বিম্ব (real image) বলে। এটি সাধারণত উল্টো হয়।</p></details>
+<details><summary>সংক্ষিপ্ত প্রশ্ন ৪: দর্পণে লম্বভাবে আপতিত রশ্মি একই পথে ফিরে আসে কেন?</summary>
+<p>লম্বভাবে আপতিত হলে আপতন কোণ 0°, প্রতিফলনের সূত্র অনুযায়ী প্রতিফলন কোণও 0°, তাই রশ্মি আপতিত পথেই ফিরে যায়।</p></details>
+</section>
+
+<section class="topic" id="revision">
+<h2><span class="no">⚡</span> এক পাতায় পুরো অধ্যায়<span class="sub">পরীক্ষার আগের রাতে এটুকু পড়লেই চলবে</span></h2>
+<table>
+<tr><th>বিষয়</th><th>এক লাইনে</th></tr>
+<tr><td>আলোর প্রকৃতি</td><td>তড়িৎচৌম্বকীয়, অনুপ্রস্থ, মাধ্যম লাগে না; দৃশ্যমান 400–700 nm</td></tr>
+<tr><td>প্রতিফলনের সূত্র</td><td>θᵢ = θᵣ; আপতিত, প্রতিফলিত, অভিলম্ব একই সমতলে</td></tr>
+<tr><td>বস্তুর রঙ</td><td>যে রঙ প্রতিফলিত হয়, বস্তুকে সেই রঙের দেখায়; বাকি শোষিত</td></tr>
+<tr><td>সমতল আয়না</td><td>অবাস্তব, সোজা, সমান আকার, সমান দূরত্ব, ডান-বাম উল্টো; পুরো শরীরে অর্ধেক উচ্চতার আয়না</td></tr>
+<tr><td>গোলীয় আয়না</td><td>f = r/2; সমতল আয়নার f = অসীম</td></tr>
+<tr><td>উত্তল আয়না</td><td>সবসময় অবাস্তব, সোজা, ছোট; P ও F-এর মাঝে → গাড়ির আয়না, পাহাড়ি বাঁক</td></tr>
+<tr><td>অবতল আয়না</td><td>F-এর ভেতরে: অবাস্তব, সোজা, বড় → শেভিং/ডেন্টিস্ট। F-এর বাইরে: বাস্তব, উল্টো → টেলিস্কোপ, টর্চ (বাল্ব F-এ)</td></tr>
+<tr><td>সূত্র</td><td>1/u + 1/v = 1/f; বিবর্ধন m = l′/l = v/u</td></tr>
+<tr><td>দুটি আয়না</td><td>প্রতিবিম্ব n = 360°/θ − 1</td></tr>
+</table>
+<div class="remember">🎓 <b>অধ্যায় শেষে তুমি পারবে:</b> আলোর প্রকৃতি ও প্রতিফলনের সূত্র ব্যাখ্যা করতে, রশ্মি এঁকে সব ধরনের আয়নার প্রতিবিম্ব বের করতে, বিবর্ধন হিসাব করতে, আর দৈনন্দিন জীবনে আয়নার ব্যবহার বলতে। (বইয়ের শিখনফল, পৃষ্ঠা ২১১)</div>
+</section>
+</main>
+</div>
+
+<footer>
+পদার্থবিজ্ঞান পোর্টাল • Class 9–10 Physics (বাংলাদেশ শিক্ষাক্রম) • অধ্যায় ৮: আলোর প্রতিফলন<br>
+বইয়ের ধারণা নিজের ভাষায় সহজ করে সাজানো — মূল বইয়ের বিকল্প নয়, বইয়ের সঙ্গী। বাকি অধ্যায় যোগ করতে সেই অধ্যায়ের পৃষ্ঠা আপলোড করো। 📚
+</footer>
+<script>
+const $=id=>document.getElementById(id);
+const rad=d=>d*Math.PI/180;
+
+/* ---------- Spectrum ---------- */
+function waveColor(w){
+ if(w<400)return['#8b5cf6','অতিবেগুনি (UV) — চোখে দেখা যায় না!'];
+ if(w<450)return['#7c3aed','বেগুনি (Violet)'];
+ if(w<485)return['#2563eb','নীল (Blue)'];
+ if(w<500)return['#06b6d4','আকাশি (Cyan)'];
+ if(w<565)return['#22c55e','সবুজ (Green) — চোখ এই রঙে সবচেয়ে সংবেদনশীল'];
+ if(w<590)return['#eab308','হলুদ (Yellow)'];
+ if(w<625)return['#f97316','কমলা (Orange)'];
+ if(w<=700)return['#dc2626','লাল (Red)'];
+ return['#991b1b','অবলোহিত (IR) — চোখে দেখা যায় না, কিন্তু ক্যামেরা দেখে!'];
+}
+function drawSpec(){
+ const w=+$('specRange').value;$('specVal').textContent=w+' nm';
+ const x=60+(w-380)/(720-380)*600;
+ const [col,name]=waveColor(w);
+ $('specMark').setAttribute('x1',x);$('specMark').setAttribute('x2',x);
+ const dot=$('specDot');dot.setAttribute('cx',x);dot.setAttribute('fill',col);
+ let d='';const amp=16,per=8+(w-380)/340*26;
+ for(let px=60;px<=660;px+=4){const y=91+Math.sin((px-60)/per*Math.PI*2)*amp;d+=(px===60?'M':'L')+px+' '+y.toFixed(1)+' ';}
+ $('wavePath').setAttribute('d',d);$('wavePath').setAttribute('stroke','rgba(255,255,255,.75)');
+ $('specOut').innerHTML='λ = <b>'+w+' nm</b> → <b>'+name+'</b>'+(w>=400&&w<=700?'। এটি দৃশ্যমান আলোর মধ্যে পড়ে।':'। দৃশ্যমান সীমা 400–700 nm-এর বাইরে।');
+}
+$('specRange').addEventListener('input',drawSpec);drawSpec();
+
+/* ---------- Reflection law ---------- */
+let hatch='';for(let x=80;x<=650;x+=38)hatch+='<path d="M'+x+' 255 l-14 16"/>';
+$('hatch').innerHTML=hatch;
+function arc(cx,cy,r,a1,a2){const p=a=>[cx+r*Math.sin(rad(a)),cy-r*Math.cos(rad(a))];const[sx,sy]=p(a1),[ex,ey]=p(a2);return 'M'+sx+' '+sy+' A'+r+' '+r+' 0 0 '+(a2>a1?1:0)+' '+ex+' '+ey;}
+function drawRefl(){
+ const t=+$('reflRange').value;$('reflVal').textContent=t+'°';
+ const L=215,cx=360,cy=255;
+ const ix=cx-L*Math.sin(rad(t)),iy=cy-L*Math.cos(rad(t));
+ const ox=cx+L*Math.sin(rad(t)),oy=iy;
+ const set=(id,x1,y1,x2,y2)=>{const e=$(id);e.setAttribute('x1',x1);e.setAttribute('y1',y1);e.setAttribute('x2',x2);e.setAttribute('y2',y2);};
+ set('rayIn',ix,iy,cx,cy);set('rayOut',cx,cy,ox,oy);
+ $('arcIn').setAttribute('d',arc(cx,cy,62,-t,0));
+ $('arcOut').setAttribute('d',arc(cx,cy,62,0,t));
+ const li=$('lblIn'),lo=$('lblOut');
+ li.setAttribute('x',cx-95);li.setAttribute('y',cy-78);li.textContent='θᵢ = '+t+'°';
+ lo.setAttribute('x',cx+45);lo.setAttribute('y',cy-78);lo.textContent='θᵣ = '+t+'°';
+ $('reflOut').innerHTML=t===0?'রশ্মি <b>লম্বভাবে</b> পড়েছে (θᵢ = 0°) — তাই একই পথে ফিরে যাচ্ছে।':
+ 'আপতন কোণ <b>θᵢ = '+t+'°</b> হলে প্রতিফলন কোণও <b>θᵣ = '+t+'°</b> — সবসময় সমান! পৃষ্ঠের সাথে কোণ = '+(90-t)+'°।';
+}
+$('reflRange').addEventListener('input',drawRefl);drawRefl();
+
+/* ---------- Smooth vs rough ---------- */
+function drawRough(smooth){
+ let s='';
+ if(smooth){s+='<line x1="60" y1="240" x2="660" y2="240" stroke="#c7d2fe" stroke-width="5"/>';
+  for(let x=90;x<=640;x+=36)s+='<path d="M'+x+' 240 l-13 15" stroke="#64748b" stroke-width="2"/>';
+ }else{let pts='60,240';for(let x=100;x<=660;x+=40)pts+=' '+x+','+(228+((x/40)%3)*11);s+='<polyline points="'+pts+'" fill="none" stroke="#c7d2fe" stroke-width="5"/>';
+  s+='<text x="290" y="282" fill="#aab6e8" font-size="15">খাঁজকাটা অমসৃণ পৃষ্ঠ</text>';}
+ const outs=smooth?[0,0,0,0,0]:[-38,24,-12,42,-26];
+ for(let i=0;i<5;i++){const hx=190+i*85,hy=smooth?240:232+((i*37)%18);
+  s+='<line x1="'+(hx-95)+'" y1="'+(hy-135)+'" x2="'+hx+'" y2="'+hy+'" stroke="#fbbf24" stroke-width="3.5"/>';
+  const a=rad(45+outs[i]);const ex=hx+135*Math.sin(a),ey=hy-135*Math.cos(a);
+  s+='<line x1="'+hx+'" y1="'+hy+'" x2="'+ex+'" y2="'+ey+'" stroke="#22d3ee" stroke-width="3.5"/>';
+  s+='<circle cx="'+hx+'" cy="'+hy+'" r="4" fill="#fff"/>';}
+ s+='<text x="70" y="70" fill="#fcd34d" font-size="16">সমান্তরাল আপতিত রশ্মি</text>';
+ s+='<text x="470" y="70" fill="#67e8f9" font-size="16">'+(smooth?'সমান্তরালই থাকে ✓':'চারদিকে ছড়িয়ে পড়ে')+'</text>';
+ $('roughSvg').innerHTML=s;
+ $('roughOut').innerHTML=smooth?'<b>নিয়মিত প্রতিফলন:</b> মসৃণ পৃষ্ঠে সমান্তরাল রশ্মি সমান্তরালই থাকে — তাই আয়নায় স্পষ্ট প্রতিবিম্ব হয়।':
+ '<b>ব্যাপ্ত প্রতিফলন:</b> অমসৃণ পৃষ্ঠে প্রতিটি বিন্দুর অভিলম্ব আলাদা দিকে, রশ্মি ছড়িয়ে পড়ে — প্রতিবিম্ব হয় না, কিন্তু বস্তু সব দিক থেকে দেখা যায়।';
+ $('smoothBtn').className='btn'+(smooth?'':' ghost');$('roughBtn').className='btn'+(smooth?' ghost':'');
+}
+$('smoothBtn').onclick=()=>drawRough(true);$('roughBtn').onclick=()=>drawRough(false);drawRough(true);
+
+/* ---------- Plane mirror ---------- */
+function candle(x,base,h,color,label){
+ return '<line x1="'+x+'" y1="'+base+'" x2="'+x+'" y2="'+(base-h)+'" stroke="'+color+'" stroke-width="6"/>'
+ +'<path d="M'+x+' '+(base-h-26)+' q13 16 0 28 q-13 -12 0 -28" fill="#fbbf24"/>'
+ +'<circle cx="'+x+'" cy="'+base+'" r="5" fill="'+color+'"/>'
+ +'<text x="'+(x-34)+'" y="'+(base+24)+'" fill="'+color+'" font-size="15">'+label+'</text>';
+}
+function drawPlane(){
+ const d=+$('planeRange').value;$('planeVal').textContent=d+' cm';
+ const px=d*1.35,ox=430-px,ix=430+px,base=255,h=92;
+ $('planeObj').innerHTML=candle(ox,base,h,'#22d3ee','বস্তু');
+ $('planeImg').innerHTML=candle(ix,base,h,'#f472b6','প্রতিবিম্ব');
+ let r='';
+ [[430,120],[430,200]].forEach(([mx,my])=>{
+  r+='<line x1="'+ox+'" y1="'+(base-h-14)+'" x2="'+mx+'" y2="'+my+'" stroke="#fbbf24" stroke-width="3"/>';
+  const dx=mx-ox,dy=my-(base-h-14);const ex=mx-dx*.85,ey=my+dy*.85;
+  r+='<line x1="'+mx+'" y1="'+my+'" x2="'+ex+'" y2="'+ey+'" stroke="#22d3ee" stroke-width="3"/>';
+  r+='<line x1="'+mx+'" y1="'+my+'" x2="'+ix+'" y2="'+(base-h-14)+'" stroke="#f472b6" stroke-width="2.5" stroke-dasharray="7 6"/>';
+ });
+ $('planeRays').innerHTML=r;
+ $('planeDist').textContent='বস্তু '+d+' cm ← আয়না → প্রতিবিম্ব '+d+' cm';
+ $('planeOut').innerHTML='বস্তু আয়না থেকে <b>'+d+' cm</b> দূরে, প্রতিবিম্বও ঠিক <b>'+d+' cm</b> পেছনে। আকার <b>সমান</b>, <b>সোজা</b>, কিন্তু <b>অবাস্তব</b> ও ডান-বাম উল্টানো। গোলাপি ড্যাশ লাইন = রশ্মির কাল্পনিক বর্ধিতাংশ।';
+}
+$('planeRange').addEventListener('input',drawPlane);drawPlane();
+
+/* ---------- Two mirrors ---------- */
+function drawTwo(){
+ const t=+$('twoRange').value;$('twoVal').textContent=t+'°';
+ const cx=360,cy=150;let s='';
+ if(t>=180){
+  s+='<line x1="210" y1="35" x2="210" y2="255" stroke="#c7d2fe" stroke-width="5"/><line x1="510" y1="35" x2="510" y2="255" stroke="#c7d2fe" stroke-width="5"/>';
+  for(let i=0;i<4;i++){s+='<circle cx="'+(270+i*60)+'" cy="145" r="11" fill="#f472b6" opacity="'+(1-i*.18)+'"/>';}
+  s+='<circle cx="360" cy="145" r="13" fill="#fbbf24"/><text x="330" y="120" fill="#fcd34d" font-size="15">বস্তু</text>';
+  s+='<text x="250" y="285" fill="#aab6e8" font-size="15">সমান্তরাল আয়না → প্রতিবিম্বের সারি চলতেই থাকে…</text>';
+  $('twoOut').innerHTML='θ = 180° মানে আয়না দুটি <b>সমান্তরাল</b> — প্রতিবিম্ব <b>অসীম</b> সংখ্যক! সেলুনের দুই দেয়ালের আয়নায় এটা দেখেছ নিশ্চয়ই।';
+ }else{
+  const n=Math.round(360/t)-1;
+  const a1=rad(-90-t/2),a2=rad(-90+t/2);
+  [[a1],[a2]].forEach(([a])=>{s+='<line x1="'+cx+'" y1="'+cy+'" x2="'+(cx+150*Math.cos(a))+'" y2="'+(cy+150*Math.sin(a))+'" stroke="#c7d2fe" stroke-width="5"/>';});
+  s+='<circle cx="'+cx+'" cy="'+cy+'" r="5" fill="#fff"/>';
+  const R=105;
+  s+='<circle cx="'+cx+'" cy="'+(cy-R)+'" r="13" fill="#fbbf24"/><text x="'+(cx-18)+'" y="'+(cy-R-22)+'" fill="#fcd34d" font-size="15">বস্তু</text>';
+  for(let i=1;i<=n;i++){const a=rad(-90+i*(360/(n+1)));const x=cx+R*Math.cos(a),y=cy+R*Math.sin(a);
+   s+='<circle cx="'+x+'" cy="'+y+'" r="11" fill="#f472b6" opacity=".8"/>';}
+  s+='<text x="'+(cx-30)+'" y="'+(cy+42)+'" fill="#c7d2fe" font-size="16">θ = '+t+'°</text>';
+  $('twoOut').innerHTML='n = 360°/'+t+'° − 1 = <b>'+n+'টি প্রতিবিম্ব</b>। কোণ যত ছোট, প্রতিবিম্ব তত বেশি — ক্যালাইডোস্কোপের নকশা এভাবেই তৈরি হয়!';
+ }
+ $('twoMirrorSvg').innerHTML=s;
+}
+$('twoRange').addEventListener('input',drawTwo);drawTwo();
+
+/* ---------- Spherical mirror helpers ---------- */
+function axisMarks(P,F,C,y,labels){
+ let s='<line x1="35" y1="'+y+'" x2="695" y2="'+y+'" stroke="#33448a" stroke-width="2" stroke-dasharray="6 6"/>';
+ [[P,'P (মেরু)'],[F,'F'],[C,'C']].forEach(([x,l])=>{s+='<circle cx="'+x+'" cy="'+y+'" r="5" fill="#fbbf24"/><text x="'+(x-8)+'" y="'+(y+28)+'" fill="#fcd34d" font-size="15">'+l+'</text>';});
+ return s;
+}
+function arrow(x,base,h,color,label,dashed){
+ const top=base-h,dir=h>=0?-1:1;
+ return '<line x1="'+x+'" y1="'+base+'" x2="'+x+'" y2="'+top+'" stroke="'+color+'" stroke-width="6"'+(dashed?' stroke-dasharray="8 5"':'')+'/>'
+ +'<path d="M'+x+' '+top+' l-9 '+(dir*-16)+' M'+x+' '+top+' l9 '+(dir*-16)+'" stroke="'+color+'" stroke-width="5" fill="none"/>'
+ +'<text x="'+(x-24)+'" y="'+(base+48)+'" fill="'+color+'" font-size="15">'+label+'</text>';
+}
+
+/* ---------- Convex mirror ---------- */
+function drawConvex(){
+ const u=+$('convexRange').value,f=12;$('convexVal').textContent=u+' cm';
+ const v=f*u/(u+f),m=v/u,sc=6,P=500,axis=165,ox=P-u*sc,ix=P+v*sc,h=78;
+ let s=axisMarks(P,P+f*sc,P+2*f*sc,axis);
+ s+='<path d="M'+P+' 45 Q '+(P-42)+' '+axis+' '+P+' 285" fill="none" stroke="#c7d2fe" stroke-width="6"/>';
+ s+='<text x="'+(P-70)+'" y="35" fill="#c7d2fe" font-size="15">উত্তল আয়না</text>';
+ s+=arrow(ox,axis,h,'#22d3ee','বস্তু');
+ s+=arrow(ix,axis,h*m,'#f472b6','প্রতিবিম্ব',true);
+ const my=axis-h;
+ s+='<line x1="'+ox+'" y1="'+my+'" x2="'+(P-18)+'" y2="'+my+'" stroke="#fbbf24" stroke-width="3"/>';
+ s+='<line x1="'+(P-18)+'" y1="'+my+'" x2="'+(P-190)+'" y2="'+(my-58)+'" stroke="#22d3ee" stroke-width="3"/>';
+ s+='<line x1="'+(P-18)+'" y1="'+my+'" x2="'+ix+'" y2="'+(axis-h*m)+'" stroke="#f472b6" stroke-width="2.5" stroke-dasharray="7 6"/>';
+ s+='<line x1="'+ox+'" y1="'+my+'" x2="'+(P-10)+'" y2="'+(axis-28)+'" stroke="#fbbf24" stroke-width="3"/>';
+ s+='<line x1="'+(P-10)+'" y1="'+(axis-28)+'" x2="'+(ox+40)+'" y2="'+(axis+72)+'" stroke="#22d3ee" stroke-width="3"/>';
+ s+='<line x1="'+(P-10)+'" y1="'+(axis-28)+'" x2="'+ix+'" y2="'+(axis-h*m)+'" stroke="#f472b6" stroke-width="2.5" stroke-dasharray="7 6"/>';
+ $('convexSvg').innerHTML=s;
+ $('convexOut').innerHTML='u = <b>'+u+' cm</b>, f = 12 cm → প্রতিবিম্ব আয়নার পেছনে <b>v = '+v.toFixed(1)+' cm</b> দূরে (P ও F-এর মাঝে), বিবর্ধন <b>m = '+m.toFixed(2)+'</b>। প্রতিবিম্ব: <b>অবাস্তব, সোজা, ছোট</b> — সবসময়!';
+}
+$('convexRange').addEventListener('input',drawConvex);drawConvex();
+
+/* ---------- Concave mirror ---------- */
+function drawConcave(){
+ const u=+$('concaveRange').value,f=12;$('concaveVal').textContent=u+' cm';
+ const sc=6,P=575,axis=175,ox=P-u*sc,h=80;
+ let s=axisMarks(P,P-f*sc,P-2*f*sc,axis);
+ s+='<path d="M'+P+' 40 Q '+(P-55)+' '+axis+' '+P+' 310" fill="none" stroke="#c7d2fe" stroke-width="6"/>';
+ s+='<text x="'+(P-40)+'" y="30" fill="#c7d2fe" font-size="15">অবতল আয়না</text>';
+ s+=arrow(ox,axis,h,'#22d3ee','বস্তু');
+ let zone,out;
+ if(u===f){zone='atF';
+  s+='<line x1="'+ox+'" y1="'+(axis-h)+'" x2="'+(P-24)+'" y2="'+(axis-h)+'" stroke="#fbbf24" stroke-width="3"/>';
+  s+='<line x1="'+(P-24)+'" y1="'+(axis-h)+'" x2="80" y2="'+(axis+38)+'" stroke="#22d3ee" stroke-width="3"/>';
+  out='বস্তু ঠিক <b>ফোকাস F-এ</b> (u = f = 12 cm) — প্রতিফলিত রশ্মি সমান্তরাল হয়ে যায়, <b>কোনো প্রতিবিম্ব তৈরি হয় না</b> (অসীম দূরত্বে)।';
+ }else{
+  const v=f*u/(u-f),m=Math.abs(v)/u;
+  const real=v>0;
+  let ix=real?P-v*sc:P+Math.abs(v)*sc;
+  const clamped=ix<45||ix>690;ix=Math.max(45,Math.min(690,ix));
+  let ih=(real?-1:1)*Math.min(h*m,150);
+  s+=arrow(ix,axis,ih,'#f472b6','প্রতিবিম্ব',!real);
+  const my=axis-h,mx=P-24;
+  s+='<line x1="'+ox+'" y1="'+my+'" x2="'+mx+'" y2="'+my+'" stroke="#fbbf24" stroke-width="3"/>';
+  if(real){s+='<line x1="'+mx+'" y1="'+my+'" x2="'+ix+'" y2="'+(axis-ih)+'" stroke="#22d3ee" stroke-width="3"/>';}
+  else{s+='<line x1="'+mx+'" y1="'+my+'" x2="'+(mx-230)+'" y2="'+(my+105)+'" stroke="#22d3ee" stroke-width="3"/>'
+        +'<line x1="'+mx+'" y1="'+my+'" x2="'+ix+'" y2="'+(axis-ih)+'" stroke="#f472b6" stroke-width="2.5" stroke-dasharray="7 6"/>';}
+  s+='<line x1="'+ox+'" y1="'+my+'" x2="'+(P-16)+'" y2="'+(axis-18)+'" stroke="#fbbf24" stroke-width="3" opacity=".75"/>';
+  if(real)s+='<line x1="'+(P-16)+'" y1="'+(axis-18)+'" x2="'+ix+'" y2="'+(axis-ih)+'" stroke="#22d3ee" stroke-width="3" opacity=".75"/>';
+  zone=!real?'insideF':(u>2*f?'beyondC':(u===2*f?'atC':'betweenCF'));
+  const nature=real?'<b>বাস্তব, উল্টো</b>':'<b>অবাস্তব, সোজা</b>';
+  const size=m>1.02?'<b>বড়</b>':(m<0.98?'<b>ছোট</b>':'<b>সমান আকারের</b>');
+  out='u = <b>'+u+' cm</b>, f = 12 cm → 1/v = 1/12 − 1/'+u+' → প্রতিবিম্ব '+(real?'আয়নার সামনে':'আয়নার <b>পেছনে</b>')+' <b>v = '+Math.abs(v).toFixed(1)+' cm</b>, বিবর্ধন <b>m = '+m.toFixed(2)+'</b>। প্রতিবিম্ব: '+nature+', '+size+'।'+(clamped?' (ছবি অনেক দূরে বলে চিত্রে সংক্ষেপে দেখানো হয়েছে)':'');
+ }
+ $('concaveSvg').innerHTML=s;$('concaveOut').innerHTML=out;
+ document.querySelectorAll('#concaveTable tr').forEach(tr=>tr.classList.toggle('hl',tr.dataset.zone===zone));
+}
+$('concaveRange').addEventListener('input',drawConcave);drawConcave();
+
+/* ---------- Torch ---------- */
+function drawTorch(){
+ const u=+$('torchRange').value,f=12;$('torchVal').textContent=u+' cm';
+ const sc=6,P=605,axis=132,bx=P-u*sc;
+ let s=axisMarks(P,P-f*sc,P-2*f*sc,axis);
+ s+='<path d="M'+P+' 22 Q '+(P-48)+' '+axis+' '+P+' 242" fill="none" stroke="#c7d2fe" stroke-width="6"/>';
+ s+='<circle cx="'+bx+'" cy="'+axis+'" r="13" fill="#fbbf24"/><text x="'+(bx-16)+'" y="'+(axis-24)+'" fill="#fcd34d" font-size="15">বাল্ব</text>';
+ [42,86,178,222].forEach(my=>{
+  const mx=P-30+Math.abs(my-axis)*.12;
+  s+='<line x1="'+bx+'" y1="'+axis+'" x2="'+mx+'" y2="'+my+'" stroke="#fbbf24" stroke-width="2.5" opacity=".8"/>';
+  let ex,ey;
+  if(u===f){ex=55;ey=my;}
+  else{const v=f*u/(u-f),ix=P-v*sc;const t=(mx-55)/(mx-ix);ex=55;ey=my+(axis-my)*t;}
+  s+='<line x1="'+mx+'" y1="'+my+'" x2="'+ex+'" y2="'+ey+'" stroke="#22d3ee" stroke-width="3"/>';
+ });
+ $('torchSvg').innerHTML=s;
+ $('torchOut').innerHTML=u===f?'বাল্ব ঠিক <b>ফোকাসে</b> (12 cm) — প্রতিফলিত রশ্মি পুরোপুরি <b>সমান্তরাল</b>, আলো অনেক দূরে যায়। টর্চ/হেডলাইট এভাবেই বানানো হয়! 🔦':
+ (u<f?'বাল্ব ফোকাসের <b>ভেতরে</b> — রশ্মি ছড়িয়ে পড়ছে (অপসারী), আলো দূরে যাবে না। স্লাইডার 12 cm-এ নাও!':
+ 'বাল্ব ফোকাসের <b>বাইরে</b> — রশ্মি এক বিন্দুতে মিলে আবার ছড়াচ্ছে। সমান্তরাল রশ্মির জন্য বাল্বকে ঠিক 12 cm-এ (F) রাখো!');
+}
+$('torchRange').addEventListener('input',drawTorch);drawTorch();
+
+/* ---------- Formula lab ---------- */
+$('labBtn').onclick=()=>{
+ const type=$('labType').value,u=parseFloat($('labU').value),f=parseFloat($('labF').value);
+ if(!(u>0)||!(f>0)){$('labOut').innerHTML='⚠️ u ও f-এর ধনাত্মক মান বসাও।';return;}
+ if(type==='plane'){$('labOut').innerHTML='সমতল আয়না: প্রতিবিম্ব আয়নার পেছনে <b>v = '+u+' cm</b>, বিবর্ধন <b>m = 1</b>। <b>অবাস্তব, সোজা, সমান আকার</b>, ডান-বাম উল্টানো।';return;}
+ if(type==='convex'){const v=f*u/(u+f),m=v/u;
+  $('labOut').innerHTML='উত্তল আয়না: 1/v হিসাব থেকে প্রতিবিম্ব পেছনে <b>v = '+v.toFixed(2)+' cm</b> (P ও F-এর মাঝে), <b>m = '+m.toFixed(2)+'</b>। <b>অবাস্তব, সোজা, ছোট</b> — সবসময়।';return;}
+ if(u===f){$('labOut').innerHTML='অবতল আয়না: বস্তু ঠিক ফোকাসে — প্রতিফলিত রশ্মি সমান্তরাল, <b>প্রতিবিম্ব অসীম দূরত্বে</b> (তৈরি হয় না)।';return;}
+ const v=f*u/(u-f),m=Math.abs(v)/u,real=v>0;
+ $('labOut').innerHTML='অবতল আয়না: 1/v = 1/'+f+' − 1/'+u+' → প্রতিবিম্ব '+(real?'সামনে':'পেছনে')+' <b>v = '+Math.abs(v).toFixed(2)+' cm</b>, <b>m = '+m.toFixed(2)+'</b>। প্রতিবিম্ব: <b>'+(real?'বাস্তব, উল্টো':'অবাস্তব, সোজা')+', '+(m>1?'বড়':m<1?'ছোট':'সমান আকারের')+'</b>।';
+};
+
+/* ---------- Quiz ---------- */
+const QUIZ=[
+ ['শব্দ কোন ধরনের তরঙ্গ?',['অনুপ্রস্থ','অনুদৈর্ঘ্য','তড়িৎচৌম্বকীয়','বেতার'],1,'শব্দ অনুদৈর্ঘ্য তরঙ্গ; মাধ্যম ছাড়া চলতে পারে না।'],
+ ['শব্দের বেগ সবচেয়ে বেশি কোন মাধ্যমে?',['গ্যাস','তরল','কঠিন','প্লাজমা'],2,'কঠিন > তরল > গ্যাস। কণা কাছাকাছি থাকায় কম্পন দ্রুত ছড়ায়।'],
+ ['প্রতিধ্বনি শুনতে প্রতিফলক কমপক্ষে কত দূরে থাকতে হয়?',['3.4 m','10 m','16.6 m','33 m'],2,'কান 0.1 s ব্যবধান আলাদা করতে পারে: (332×0.1)/2 = 16.6 m।'],
+ ['দৃশ্যমান আলোর তরঙ্গদৈর্ঘ্যের সীমা কত?',['40–70 nm','400–700 nm','700–1000 nm','1–10 nm'],1,'400 nm (বেগুনি) থেকে 700 nm (লাল)।'],
+ ['আপতন কোণ 35° হলে প্রতিফলন কোণ কত?',['55°','70°','35°','90°'],2,'প্রতিফলনের সূত্র: θᵢ = θᵣ সবসময়।'],
+ ['সমতল দর্পণের প্রতিবিম্ব কোনটি?',['বাস্তব ও বড়','অবাস্তব, সোজা, সমান আকার','উল্টো ও ছোট','পর্দায় ধরা যায়'],1,'সমতল আয়না: অবাস্তব, সোজা, সমান, সমান দূরত্বে, ডান-বাম উল্টো।'],
+ ['উত্তল দর্পণ কোথায় ব্যবহার হয়?',['টর্চে','গাড়ির রিয়ার-ভিউ আয়নায়','টেলিস্কোপে','শেভিং আয়নায়'],1,'উত্তল আয়নায় বড় এলাকা ছোট ছবিতে দেখা যায়। বাকিগুলো অবতল আয়নার কাজ।'],
+ ['অবতল আয়নার ফোকাসের ভেতরে বস্তু রাখলে প্রতিবিম্ব—',['বাস্তব, উল্টো, ছোট','অবাস্তব, সোজা, বড়','বাস্তব, সোজা','তৈরি হয় না'],1,'F-এর ভেতরে: অবাস্তব, সোজা, বড় — শেভিং আয়নার নীতি।'],
+ ['বক্রতার ব্যাসার্ধ 20 cm হলে ফোকাস দূরত্ব কত?',['20 cm','40 cm','10 cm','5 cm'],2,'f = r/2 = 20/2 = 10 cm।'],
+ ['2 cm বস্তুর প্রতিবিম্ব 6 cm হলে বিবর্ধন কত?',['12','3','0.33','8'],1,'m = l′/l = 6/2 = 3 গুণ।'],
+ ['1.6 m লম্বা মানুষের পুরো শরীর দেখতে আয়না কমপক্ষে কত লম্বা?',['1.6 m','0.8 m','1.2 m','0.4 m'],1,'উচ্চতার অর্ধেকই যথেষ্ট: 0.8 m, দূরত্ব যাই হোক।'],
+ ['সবুজ আলোতে লাল গোলাপ কেমন দেখাবে?',['লাল','সবুজ','কালো','সাদা'],2,'গোলাপ শুধু লাল প্রতিফলিত করে; সবুজ আলোতে লাল নেই, তাই কালো।']
+];
+let answered=new Set(),score=0;
+function renderQuiz(){
+ $('quizBox').innerHTML=QUIZ.map((q,i)=>'<div class="q"><p>'+(i+1)+'. '+q[0]+'</p><div class="opts">'
+  +q[1].map((o,j)=>'<button class="opt" data-q="'+i+'" data-o="'+j+'">'+'কখগঘ'[j]+') '+o+'</button>').join('')
+  +'</div><div class="why" id="why'+i+'">✅ '+q[3]+'</div></div>').join('');
+ document.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
+  const i=+b.dataset.q,j=+b.dataset.o;if(answered.has(i))return;answered.add(i);
+  const right=QUIZ[i][2];
+  document.querySelectorAll('[data-q="'+i+'"]').forEach(x=>{if(+x.dataset.o===right)x.classList.add('right');});
+  if(j===right)score++;else b.classList.add('wrong');
+  $('why'+i).style.display='block';
+  $('scoreOut').innerHTML='স্কোর: <b>'+score+' / '+QUIZ.length+'</b>'+(answered.size===QUIZ.length?(score===QUIZ.length?' — 🏆 পুরো নম্বর! তুমি প্রতিফলনের মাস্টার!':score>=9?' — 🌟 দারুণ! আরেকটু হলেই পুরো নম্বর।':' — 💪 উপরের সিমুলেশনগুলো আবার খেলে দেখো, তারপর আবার চেষ্টা করো।'):' — চালিয়ে যাও!');
+ });
+}
+renderQuiz();
+$('quizReset').onclick=()=>{answered=new Set();score=0;$('scoreOut').textContent='স্কোর: 0 / 12 — শুরু করো! 🚀';renderQuiz();};
+
+/* ---------- Progress, nav, search, font ---------- */
+const doneKey='physics-portal-done';
+let doneSet=new Set(JSON.parse(localStorage.getItem(doneKey)||'[]'));
+function paintDone(){
+ document.querySelectorAll('.doneBox').forEach(c=>{c.checked=doneSet.has(c.dataset.t);});
+ document.querySelectorAll('nav.side a').forEach(a=>a.classList.toggle('done',doneSet.has(a.dataset.t)));
+}
+document.querySelectorAll('.doneBox').forEach(c=>c.onchange=()=>{
+ c.checked?doneSet.add(c.dataset.t):doneSet.delete(c.dataset.t);
+ localStorage.setItem(doneKey,JSON.stringify([...doneSet]));paintDone();
+});
+paintDone();
+window.addEventListener('scroll',()=>{
+ const h=document.documentElement;
+ $('prog').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+});
+$('search').addEventListener('input',e=>{
+ const q=e.target.value.trim();
+ document.querySelectorAll('nav.side a').forEach(a=>{a.style.display=!q||a.textContent.includes(q)?'':'none';});
+});
+$('menuBtn').onclick=()=>$('sideNav').classList.toggle('open');
+document.querySelectorAll('nav.side a').forEach(a=>a.onclick=()=>$('sideNav').classList.remove('open'));
+let big=false;
+$('fontBtn').onclick=()=>{big=!big;document.body.style.fontSize=big?'19.5px':'17px';$('fontBtn').textContent=big?'অ− স্বাভাবিক লেখা':'অ+ বড় লেখা';};
+</script>
+</body>
+</html>
