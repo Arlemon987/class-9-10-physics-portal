@@ -1,12 +1,14 @@
-# Class 9–10 Physics Portal — আলোর প্রতিফলন
+# Class 9–10 Physics Portal — পুরো বই (Whole Book)
 
-Interactive learning portal for Bangladeshi Class 9–10 Physics, built from the uploaded textbook pages (Chapter 7 sample questions, pp. 206–209, and full Chapter 8: Reflection of Light, pp. 210–240).
+Interactive learning portal for Bangladeshi Class 9–10 Physics (NCTB, 2026), built from the full textbook: **all 13 chapters, 366 pages**.
+
+## Chapters
+1. ভৌত রাশি এবং তাদের পরিমাপ · 2. গতি · 3. বল · 4. কাজ, ক্ষমতা ও শক্তি · 5. পদার্থের অবস্থা ও চাপ · 6. বস্তুর ওপর তাপের প্রভাব · 7. তরঙ্গ ও শব্দ · 8. আলোর প্রতিফলন · 9. আলোর প্রতিসরণ · 10. স্থির বিদ্যুৎ · 11. চল বিদ্যুৎ · 12. বিদ্যুতের চৌম্বক ক্রিয়া · 13. তেজস্ক্রিয়তা ও ইলেকট্রনিকস
 
 ## What's inside
-- Every topic of Chapter 8 (8.1–8.8) explained in simple Bengali with English terms
-- 7 interactive simulations: light spectrum, laws of reflection, smooth vs rough surface, plane mirror, two mirrors, convex mirror, concave mirror, torch/searchlight
-- Mirror formula calculator (1/u + 1/v = 1/f)
-- 12-question MCQ quiz with explanations, creative + short questions with answer hints
-- One-page revision table, reading progress, topic search, large-text mode
+- Every numbered topic of every chapter explained in simple Bengali with English terms
+- 30+ interactive simulations (motion graphs, mirrors, lenses, Ohm's law, transformer, half-life, …)
+- Mirror formula calculator, per-chapter MCQ quizzes with explanations
+- Chapter cards home, topic search, reading progress, large-text mode
 
-Open `index.html` in any browser. No build step.
+Live: https://class-9-10-physics-portal.vercel.app — open `index.html` in any browser, no build step.
